@@ -14,14 +14,14 @@
 %----------------------
 证明一个矩阵是否为正定矩阵最直接的方法便是验证该矩阵是否满足正定矩阵的定义。然而简单的方法往往只适用于比较简单，条件较少的题型。
 就例如例~\eqref{eg:1}，~\eqref{eg:2}
-\begin{example}\label{eg:1}\citeu{gaodai_1}
-  如果$A$,$B$都是$n$阶的正定矩阵，证明：$A+B$也是正定矩阵
+\begin{example}[\citeu{gaodai_1}]\label{eg:1}
+  如果$A$,$B$都是$n$阶的正定矩阵，证明：$A+B$也是正定矩阵。
 \end{example}
 \begin{solution}
   因为$A$,$B$都是$n$阶正定矩阵，所以任意一组不为零的向量$X \in R^{n \times 1}$,都有$X^TAX>0$,$X^TB>0$.又$X^T(A+B)X=X^TAX+X^TBX$,所以$X^T(A+B)X>0$,
   所以$A+B$是正定矩阵。
 \end{solution}
-\begin{example}(改自华南理工大学2011年研究生考试高等代数试题)\label{eg:2}\citeu{li_1}
+\begin{example}[\citeu{li_1}(改自华南理工大学2011年研究生考试高等代数试题)]\label{eg:2}
   设$A=(a_ij)_{n \times n}$,$B=(b_ij)_{n \times n}$为两个实对称正定矩阵.证明：$n$阶实方阵
   \[C=
 \begin{pmatrix}
@@ -42,7 +42,7 @@
 \section{顺序主子式法}
 通过对正定矩阵的分析，我们知道各阶顺序主子式的值均大于零的矩阵是正定矩阵，这种方法在矩阵是低阶尤其是二，三阶的时候格外的好用，
 但与之相对应的，这种方法很难应用到高阶矩阵中。通过例~\ref{eg:3}和例~\ref{eg:4}可以体会到顺序主子式在低阶矩阵中应用。
-\begin{example}\label{eg:3}\citeu{gaodai_3}
+\begin{example}[\citeu{gaodai_3}]\label{eg:3}
   判定矩阵 $A=\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$ 是否为正定矩阵。
 \end{example}
 \begin{solution}
@@ -50,7 +50,7 @@
 
   二阶顺序主子式：$D_2 = \begin{vmatrix}3&-1\\-1&3\end{vmatrix} = 3\times3 - (-1)\times(-1) = 9 - 1 = 8 > 0$
 \end{solution}
-\begin{example}\label{eg:4}\citeu{wai_2}
+\begin{example}[\citeu{wai_2}]\label{eg:4}
   判定矩阵 $A=\begin{pmatrix}10&5&2\\5&3&2\\2&2&3\end{pmatrix}$ 是否为正定矩阵。
 \end{example}
 \begin{solution}
@@ -64,7 +64,7 @@
 \section{特征值法}
 特征值是矩阵的重要性质，它表示矩阵在特征向量方向上的伸缩系数，当这种性质应用在正定矩阵的判定当中我们可以发现当矩阵的特征值全为正数的时候，矩阵就是正定的。
 因此我们也可以通过计算矩阵的特征值来判断矩阵的正定性，这种方法可以用在低阶或者一些抽象的矩阵当中，就例如例~\ref{eg:5}和例~\ref{eg:6}
-\begin{example}\label{eg:5}\citeu{li_2}
+\begin{example}[\citeu{li_2}]\label{eg:5}
   设$A$是$n$阶正定矩阵,$B$是$n$阶半正定矩阵,并且满足$A^2=B^2$.
   证明:$B$是正定矩阵
 \end{example}
@@ -77,7 +77,7 @@
     \]
     所以$\mu_i>0,i=1,2,\cdots,n$. 因此$B$是正定矩阵.
 \end{solution}
-\begin{example}\label{eg:6}\citeu{gaodai_3}
+\begin{example}[\citeu{gaodai_3}]\label{eg:6}
   判断矩阵$A=\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ 是否为正定矩阵，并证明之。
 \end{example}
 \begin{proof}
@@ -94,7 +94,7 @@
 从正定矩阵的研究来看，正定矩阵是基于对二次型的研究而衍生出来，而惯性指数是二次型的一个重要性。基于对二次型的研究，我们发现当二次型的
 正惯性指数为二次型的阶数一致时，二次型是正定的。因此我们也能够通过非退化线性变换将二次型化为标准型，进而判断二次型的正惯性指数并以此判断
 相应矩阵的正定性。我们根据两道例题来进一步理解这种方法。
-\begin{example}\citeu{gaodai_1}
+\begin{example}[\citeu{gaodai_1}]
   判断二次型$f(x_1,x_2,x_3)=10x_1^2 + 8x_1x_2 + 24x_1x_3 + 2x_2^2 - 28x_2x_3 + x_3^2$是否正定
 \end{example}
 \begin{solution}\[
@@ -149,7 +149,7 @@
 \end{solution}
 
 从上面这个例子看出，相较于顺序主子式法，惯性指数法的计算量比较轻松一些，我们继续看下一个例子。
-\begin{example}\citeu{gaodai_4}
+\begin{example}[\citeu{gaodai_4}]
 $f(x_1,x_2,\cdots,x_n) = (x_1+a_1x_2)^2 + (x_2+a_2x_3)^2 + \cdots + (x_{n-1}+a_{n-1}x_n)^2 + (x_n+a_nx_1)^2,$
 其中$a_i(i=1,2,\cdots,n)$为实数. 试问: 当$a_1,a_2,\cdots,a_n$满足何种条件时,二次型$f(x_1,x_2,\cdots,x_n)$为正定二次型?
 \end{example}
@@ -184,7 +184,7 @@ $f(x_1,x_2,\cdots,x_n) = (x_1+a_1x_2)^2 + (x_2+a_2x_3)^2 + \cdots + (x_{n-1}+a_{
 因此我们也可以通过合同关系来判定矩阵的正定性。对于具体矩阵(元素全知的矩阵)我们可以通过对矩阵做合同变换，
 看变换后的结果是否为单位矩阵或者是对角元为正数的矩阵，而对于抽象矩阵(元素未知的矩阵)，
 我们可以通过将矩阵拆分成可逆矩阵的转置乘积，即$$A=C^\mathrm{T}C，\text{其中C是可逆矩阵}$$来判断正定性。
-\begin{example}[Wilson测试矩阵]\citeu{wai_3}  
+\begin{example}[\citeu{wai_3}(Wilson测试矩阵)]  
 证明矩阵$W$是正定矩阵\[
 W = \begin{bmatrix}
 5 & 7 & 6 & 5 \\
@@ -263,7 +263,7 @@ W = \begin{bmatrix}
 然而经过对正定矩阵的研究表明$C$不是可逆矩阵也可以证明$A$是正定矩阵，
 只需要$C$是秩为$n$的列(行)满秩实矩阵，使得$A=C^\mathrm{T}C(CC^\mathrm{T})$，则$A$正定。
 这样一来，就极大的扩充矩阵拆分的范围，减轻了计算的负担。
-\begin{example}\citeu{gaodai_3}
+\begin{example}[\citeu{gaodai_3}]
   设 $A_1,A_2,\dots,A_k$ 均为 $n$ 阶实对称正定矩阵，$c_1,c_2,\dots,c_k>0$，则
 \[
 M = c_1A_1 + c_2A_2 + \cdots + c_kA_k
@@ -296,7 +296,7 @@ M = c_1A_1 + c_2A_2 + \cdots + c_kA_k
     \]
     由定理~\ref{theo_6}得矩阵$M$正定，
 \end{solution}
-\begin{example}\citeu{wai_1}
+\begin{example}[\citeu{wai_1}]
   设 $A$ 为 $n$ 阶实对称正定矩阵，$D$ 为任意 $r \times n$ 实矩阵，则矩阵\[M = A + D^\mathrm{T} D\]是正定矩阵。
 \end{example}
 \begin{solution}

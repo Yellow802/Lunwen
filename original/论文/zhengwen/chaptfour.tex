@@ -20,7 +20,7 @@
     设$A$是$n$阶正定矩阵，证明：$A$的所有顺序主子式均大于零，当且仅当存在唯一的对角元全为1的上三角矩阵$S$和对角元全为正的对角矩阵$D$，
     使得$A = S^\mathrm{T} D S$。
 \end{example}
-\begin{solution}
+\begin{proof}
 必要性：若$A$为正定矩阵，则其所有顺序主子式均大于零。
 根据Cholesky分解定理，存在唯一的对角元为正数的上三角矩阵$R$，使得
 $A = R^\mathrm{T}R$
@@ -52,12 +52,12 @@ $$
 故$A$为正定矩阵，其所有顺序主子式均大于零。
 
 综上，命题得证
-\end{solution}
+\end{proof}
 
 \section{不等式}
 根据正定矩阵的定义，我们可以知道，正定矩阵与不等式有着紧密的联系。关于正定矩阵的不等式有很多，要证明这些不等式就要综合的运用正定矩阵的性质、
 定理、判定方法等。
-\begin{example}\citeu{gaodai_1}
+\begin{example}[\citeu{gaodai_1}]
     设$A=(a_{ij})$是$n$阶正定矩阵，证明：\begin{enumerate}
         \item $|A|\leqslant a_{nn}H_{n-1}$,$H_{n-1}$是$A$的$n-1$阶顺序主子式
         \item $|A|\leqslant a_{11}a_{22}\cdots a_{nn}$

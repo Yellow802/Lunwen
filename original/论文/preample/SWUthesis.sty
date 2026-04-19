@@ -230,11 +230,11 @@
 \theminutes
 }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\newtheorem{theorem}{定理}           
-\newtheorem{lemma}{引理}             
+%\newtheorem{theorem}{定理}           
+%\newtheorem{lemma}{引理}             
 \newtheorem{exercise}{练习}          
 \def\theproblem{\thesection.\arabic{exercise}}     
-\newtheorem{definition}{{\bf 定义}}                
+%\newtheorem{definition}{{\bf 定义}}                
 \def\proofname{\bf 证明}                           
 %\def\CTEX@appendixname{}
 %\renewcommand{\appendices}{\heiti 附录}
@@ -242,11 +242,23 @@
 %\newcommand{\zhaiyao}{\heiti 摘要：}               
 \newtheorem{proposition}{命题}       
 \newtheorem{property}{性质}          
-\newtheorem{example}{例}          
-\newtheorem{corollary}[theorem]{推论}
+%\newtheorem{example}{例}          
+%\newtheorem{corollary}[theorem]{推论}
 \theoremstyle{definition}
 \newtheorem*{solution}{解}%
 \newtheorem*{note}{注}      
+\newtheoremstyle{mydefstyle}
+  {\topsep}{\topsep}{\normalfont}
+  {}{\bfseries}{.}{5pt}
+  {\thmname{#1}\thmnumber{ #2}\thmnote{#3}}
+\theoremstyle{mydefstyle}
+
+% 你的环境（不变）
+\newtheorem{definition}{{\bf 定义}}
+\newtheorem{theorem}{定理}           
+\newtheorem{lemma}{引理}
+\newtheorem{example}{例}          
+\newtheorem{corollary}[theorem]{推论}
 %\theoremstyle{definition}\newtheorem*{fenxi}{\heiti 分析\hspace{0.1mm}}   %
 \renewcommand\theenumi{{\rm(\arabic{enumi})}}
 \renewcommand\theenumii{{\rm\alph{enumii}}}
