@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  20 APR 2026 00:09
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  21 APR 2026 02:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1794,21 +1794,19 @@ Overfull \hbox (26.26901pt too wide) in paragraph at lines 227--228
 
 
 
-] [9] [10] [11]
-Missing character: There is no ， (U+FF0C) in font [lmroman12-regular]:mapping=tex-text;!
-
-Overfull \hbox (42.15004pt too wide) detected at line 251
+] [9] [10] [11] [12] [13]
+Overfull \hbox (42.15004pt too wide) detected at line 312
 [][]
  []
 
-[12]
+[14]
 Missing character: There is no ， (U+FF0C) in font [lmroman12-regular]:mapping=tex-text;!
-[13] [14]) [15]
+[15] [16]) [17]
 \openout2 = `zhengwen/chaptfour.aux'.
 
  (./zhengwen/chaptfour.tex
 第4章
-[16
+[18
 
 
 
@@ -1818,12 +1816,12 @@ Overfull \hbox (27.30151pt too wide) in paragraph at lines 70--74
 \TU/SimSun(0)/m/n/12.045 其 中 $\OML/cmm/m/it/12.045 A[]$ \TU/SimSun(0)/m/n/12.045 是 $\OML/cmm/m/it/12.045 A$ \TU/SimSun(0)/m/n/12.045 的 左 上 角 $\OML/cmm/m/it/12.045 n \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 1$ \TU/SimSun(0)/m/n/12.045 阶 子 矩 阵  |（即 $\OML/cmm/m/it/12.045 n \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 1$ \TU/SimSun(0)/m/n/12.045 阶 顺 序 主 子 阵） ，| $\OML/cmm/m/it/12.045 ^^K \OT1/cmr/m/n/12.045 = (\OML/cmm/m/it/12.045 a[]; a[]; []  ; a[]\OT1/cmr/m/n/12.045 )[]$
  []
 
-[17] [18]) [19]
+[19] [20]) [21]
 \openout2 = `zhengwen/chaptfive.aux'.
 
  (./zhengwen/chaptfive.tex
 第5章
-) [20
+) [22
 
 
 
@@ -1836,7 +1834,7 @@ LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/m/sl' in size <10.53937> not
 (Font)              Font shape `TU/TimesNewRoman(0)/m/it' tried instead on input line 13.
 LaTeX Font Info:    Font shape `TU/SimSun(0)/m/sl' in size <10.53937> not available
 (Font)              Font shape `TU/SimSun(0)/m/it' tried instead on input line 22.
-) [21
+) [23
 
 
 
@@ -1850,7 +1848,7 @@ Class ctexbook Warning: Command `\CTEXsetup' is deprecated.
 (ctexbook)              \ctexset { chapter = { format+={\flushleft \zihao
 (ctexbook)              {4}\ziju {0}} } } is set.
 
-) [22
+) [24
 
 
 
@@ -1874,12 +1872,12 @@ Package rerunfilecheck Info: File `myTemplate.out' has not changed.
 (rerunfilecheck)             Checksum: 892DC5513B5FF1E9FBAA378E3C91DD48;2653.
  ) 
 Here is how much of TeX's memory you used:
- 36774 strings out of 468167
- 781715 string characters out of 5436503
- 1366712 words of memory out of 5000000
- 64585 multiletter control sequences out of 15000+600000
+ 36800 strings out of 468167
+ 783182 string characters out of 5436503
+ 1367713 words of memory out of 5000000
+ 64611 multiletter control sequences out of 15000+600000
  662971 words of font info for 269 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  118i,17n,131p,1271b,921s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on myTemplate.pdf (25 pages).
+Output written on myTemplate.pdf (27 pages).
