@@ -12,20 +12,24 @@
 准确判定一个矩阵为正定矩阵，通常能显著简化相关代数运算与分析过程。
 本章在前序内容的基础上，系统归纳正定矩阵的判别方法，
 并结合典型例题深入阐释正定矩阵的性质与应用，以深化对正定矩阵的理解与掌握。
-\section{定义法}\label{2_1}
+\section{定义法}\label{3_1}
 %----------------------
-判定矩阵正定性最直接的理论路径，是依据正定矩阵的定义进行验证：即对任意非零实向量$X\in \mathbb{R}^{n},\text{二次型}X^\mathrm{T}AX>0$恒成立。
-该方法逻辑严谨、形式简洁，但其适用范围受矩阵结构与问题条件的显著限制，下面结合具体例题说明定义法的应用和运用情景。
+判定矩阵正定性最直接的理论路径，是依据正定矩阵的定义进行验证：即对任意非零实向量$\boldsymbol{X}\in \mathbb{R}^{n},\text{二次型}
+\boldsymbol{X}^\mathrm{T}\boldsymbol{AX}>0$恒成立。该方法逻辑严谨、形式简洁，但其适用范围受矩阵结构与问题条件的显著限制，下面结合具体例题说明定义法的应用和运用情景。
 \begin{example}[\citeu{gaodai_1}]\label{eg:1}
-  如果$A$,$B$都是$n$阶的正定矩阵，证明：$A+B$也是正定矩阵。
+  如果$\boldsymbol{A}$,$\boldsymbol{B}$都是$n$阶的正定矩阵，证明：$\boldsymbol{A}+\boldsymbol{B}$也是正定矩阵。
 \end{example}
 \begin{solution}
-  因为$A$,$B$都是$n$阶正定矩阵，所以任意一组不为零的向量$X \in R^{n \times 1}$,都有$X^TAX>0$,$X^TB>0$.又$X^T(A+B)X=X^TAX+X^TBX$,所以$X^T(A+B)X>0$,
-  所以$A+B$是正定矩阵。
+  因为$\boldsymbol{A}$,$\boldsymbol{B}$都是$n$阶正定矩阵，所以任意一组不为零的向量$\boldsymbol{X}\in \mathbb{R}^{n \times 1}$,
+  都有$$\boldsymbol{X}^\mathrm{T}\boldsymbol{AX}>0,\boldsymbol{X}^\mathrm{T}\boldsymbol{BX}>0.$$
+  又因为$$\boldsymbol{X}^\mathrm{T}(\boldsymbol{A}+\boldsymbol{B})\boldsymbol{X}=
+  \boldsymbol{X}^\mathrm{T}\boldsymbol{AX}+\boldsymbol{X}^\mathrm{T}\boldsymbol{BX},$$
+  所以$\boldsymbol{X}^\mathrm{T}(\boldsymbol{A}+\boldsymbol{B})\boldsymbol{X}>0$,
+  所以$\boldsymbol{A}+\boldsymbol{B}$是正定矩阵。
 \end{solution}
 \begin{example}[\citeu{li_1}(改自华南理工大学2011年研究生考试高等代数试题)]\label{eg:2}
-  设$A=(a_ij)_{n \times n}$,$B=(b_ij)_{n \times n}$为两个实对称正定矩阵.证明：$n$阶实方阵
-  \[C=
+  设$\boldsymbol{A}=(a_ij)_{n \times n}$,$\boldsymbol{B}=(b_ij)_{n \times n}$为两个实对称正定矩阵.证明：$n$阶实方阵
+  \[\boldsymbol{C}=
 \begin{pmatrix}
   a_{11}b_{11} & a_{12}b_{12} & \cdots & a_{1n}b_{1n}\\
   a_{21}b_{21} & a_{22}b_{22} & \cdots & a_{2n}b_{2n}\\
@@ -35,29 +39,35 @@
   \]也是正定的。
 \end{example}
 \begin{solution}
-   因为$B$是正定矩阵，所以存在可逆矩阵$G$，使得$B=G^TG$,令$G=(g_{ij})$,则$$b_{ij}=\sum_{k=1}^{n} g_{ki}g_{kj}$$
-   任取$x=(x_1,x_2,\cdots,x_n)^T \in \mathbb{R}^n$,都有$$x^TCx=\sum_{i=1}^{n} \sum_{j=1}^{n} a_{ij}b_{ij}x_ix_j=
-   \sum_{k=1}^{n}(\sum_{i=1}^n \sum_{j=1}^{n} a_{ij}(g_{ki}x_i)(g_{kj}x_j))=\sum_{k=1}^{n}\alpha_k^{T}A\alpha_k$$
-   其中$\alpha_k=(g_{k1}x_1,g_{k2}x_2,\cdots,g_{kn}x_n)^T$.因为$A$是正定矩阵，所以$\alpha_k^{T}A\alpha_k>0$,从而
-   $$\sum_{k=1}^{n}\alpha_k^{T}A\alpha_k>0,$$既$x^TCx>0$,所以$C$是正定矩阵。
+   因为$\boldsymbol{B}$是正定矩阵，所以存在可逆矩阵$\boldsymbol{G}$，使得$\boldsymbol{B}=\boldsymbol{G}^\mathrm{T}\boldsymbol{G}$,
+   令$\boldsymbol{G}=(g_{ij})$,则$$b_{ij}=\sum_{k=1}^{n} g_{ki}g_{kj},$$
+   任取$\boldsymbol{X}=(x_1,x_2,\cdots,x_n)^T \in \mathbb{R}^n$,都有
+   $$\boldsymbol{X}^\mathrm{T}\boldsymbol{CX}=\sum_{i=1}^{n} \sum_{j=1}^{n} a_{ij}b_{ij}x_ix_j=
+   \sum_{k=1}^{n}(\sum_{i=1}^n \sum_{j=1}^{n} a_{ij}(g_{ki}x_i)(g_{kj}x_j))=
+   \sum_{k=1}^{n}\boldsymbol{\alpha_k}^\mathrm{T}\boldsymbol{A\alpha_k},$$
+   其中$\boldsymbol{\alpha_k}=(g_{k1}x_1,g_{k2}x_2,\cdots,g_{kn}x_n)^T$.
+   因为$\boldsymbol{A}$是正定矩阵，所以$\boldsymbol{\alpha_k}^\mathrm{T}\boldsymbol{A\alpha_k}>0$,从而
+   $$\sum_{k=1}^{n}\boldsymbol{\alpha_k}^\mathrm{T}\boldsymbol{A\alpha_k}>0,$$
+   即$\boldsymbol{X}^\mathrm{T}\boldsymbol{CX}>0$,所以$\boldsymbol{C}$是正定矩阵。
 \end{solution}
 \begin{example}
-  设$A$是$n$阶实对称正定矩阵，证明：$A^{-1},A^k$为正定矩阵。
+  设$\boldsymbol{A}$是$n$阶实对称正定矩阵，证明：$\boldsymbol{A}^{-1},\boldsymbol{A}^k$为正定矩阵。
+
 \end{example}
 \begin{example}
-  设$A,B$为$n$阶实对称正定矩阵，证明：矩阵$\mathbf{A}\otimes \mathbf{B}$(Kronecker积)也是正定矩阵。
+  设$\boldsymbol{A},\boldsymbol{B}$为$n$阶实对称正定矩阵，证明：矩阵$\boldsymbol{A}\otimes \boldsymbol{B}$(Kronecker积)也是正定矩阵。
 \end{example}
 从上述例题可以看出，定义法在应用中具有鲜明的适用特征：当待判定矩阵可表示为若干已知正定矩阵的和、逆、Kronecker积、幂等组合等结构时，其对应的二次型能够通过线性分解或结构转化，
 直接利用已知矩阵的正定性完成验证，无需引入复杂的代数运算或额外条件。这类问题通常结构清晰、约束明确，二次型的正定性可通过定义的线性性质或组合性质直接传递，是定义法的典型适用场景。
 同时，定义法的优势也在于此——其理论基础牢固，证明过程直接依托正定矩阵的核心概念，逻辑链条清晰，易于理解与掌握。
 然而，定义法的局限性同样突出，其有效性高度依赖二次型的可化简性。当矩阵结构复杂、含有未知参数，或为抽象形式时，定义法难以直接应用。例如以下例题：
 \begin{example}\label{eg_5}
-  设矩阵\[\mathbf{A}=\begin{pmatrix}
+  设矩阵\[\boldsymbol{A}=\begin{pmatrix}
     1&1&1\\1&2&t\\1&t&3
-  \end{pmatrix},\]当$t$为何值时，$\mathbf{A}$是正定矩阵。
+  \end{pmatrix},\]当$t$为何值时，$\boldsymbol{A}$是正定矩阵。
 \end{example}
-在此问题中，若采用定义法，需对任意非零向量$\mathbf{X}=(x_1,x_2,x_3)^\mathrm{T}$验证二次型$\mathbf{X}^\mathrm{T}\mathbf{A}\mathbf{X}>0$恒成立。该二次型含有参数$t$，
-无法通过简单的线性分解或结构转化完成证明，且对全体非零向量进行穷举验证在操作上不可行，因此定义法在此类问题中并不适用。
+在此问题中，若采用定义法，需对任意非零向量$\boldsymbol{X}=(x_1,x_2,x_3)^\mathrm{T}$验证二次型$\boldsymbol{X}^\mathrm{T}\boldsymbol{A}\boldsymbol{X}>0$恒成立。
+该二次型含有参数$t$，无法通过简单的线性分解或结构转化完成证明，且对全体非零向量进行穷举验证在操作上不可行，因此定义法在此类问题中并不适用。
 这一例子清晰地表明，定义法仅适用于结构简单、条件明确的矩阵正定性判定问题，对于含参数矩阵、高阶复杂矩阵或抽象矩阵，其操作成本极高，
 甚至无法完成判定，此时需借助顺序主子式法、特征值法等其他方法进行求解。
 \section{顺序主子式法}
@@ -72,10 +82,10 @@
 
   三阶顺序主子式：$D_3 = \begin{vmatrix}1&1&1\\1&2&t\\1&t&3\end{vmatrix}=1\times (6-t^2)-1\times(3-t)+1\times (t-2)=-(t-1)^2+2$，
   
-  令$D_3>0$得$-\sqrt{2}+1<t<\sqrt{2}+1$，所以当$t\in (-\sqrt{2}+1,\sqrt{2}+1)$时，矩阵$\mathbf{A}$为正定矩阵。
+  令$D_3>0$得$-\sqrt{2}+1<t<\sqrt{2}+1$，所以当$t\in (-\sqrt{2}+1,\sqrt{2}+1)$时，矩阵$\boldsymbol{A}$为正定矩阵。
 \end{solution}
 \begin{example}[\citeu{wai_2}]\label{eg:4}
-  判定矩阵 $A=\begin{pmatrix}10&5&2\\5&3&2\\2&2&3\end{pmatrix}$ 是否为正定矩阵。
+  判定矩阵$\boldsymbol{A}=\begin{pmatrix}10&5&2\\5&3&2\\2&2&3\end{pmatrix}$ 是否为正定矩阵。
 \end{example}
 \begin{solution}
   一阶顺序主子式：$D_1 = 10 > 0$
@@ -86,7 +96,7 @@
   =10\times(9-4)-5\times(15-4)+2\times(10-6)=50-55+8=3>0$
 \end{solution}
 \begin{example}
-  判定矩阵\[\mathbf{A}=\begin{pmatrix}
+  判定矩阵\[\boldsymbol{A}=\begin{pmatrix}
     2&-1&0\\-1&2&-1\\0&-1&2
   \end{pmatrix}\]是否为正定矩阵。
 \end{example}
@@ -99,9 +109,9 @@
 此时该方法不再具备实用性；对于无具体元素的抽象矩阵、分块矩阵，或无法直接写出各阶顺序主子式的矩阵，
 该方法则无法应用。例如以下例题：
 \begin{example}\label{eg_8}
-  设$\mathbf{A}$为$n$阶实对称矩阵，且满足$\mathbf{A}^2-3\mathbf{A}+2\mathbf{E}=0$，证明$\mathbf{A}$为正定矩阵。
+  设$\boldsymbol{A}$为$n$阶实对称矩阵，且满足$\boldsymbol{A}^2-3\boldsymbol{A}+2\mathbf{E}=0$，证明$\boldsymbol{A}$为正定矩阵。
 \end{example}
-在此问题中，矩阵$\mathbf{A}$为抽象矩阵，无具体元素表达式，无法计算其各阶顺序主子式，因此顺序主子式法完全不适用。
+在此问题中，矩阵$\boldsymbol{A}$为抽象矩阵，无具体元素表达式，无法计算其各阶顺序主子式，因此顺序主子式法完全不适用。
 这一例子表明，顺序主子式法仅适用于元素具体、阶数较低的实对称矩阵，对于高阶矩阵、抽象矩阵、分块矩阵等情形，需改用特征值法、合同法等其他判定方法。
 \section{特征值法}
 特征值是矩阵的重要性质，它表示矩阵在特征向量方向上的伸缩系数，因此实对称矩阵的正定性与其特征值的符号存在严格对应关系，
@@ -110,34 +120,34 @@
 
 对前文例~\ref{eg_8}，我们采用顺序主子式法求解如下：
 \begin{solution}
-  设矩阵$\mathbf{A}$的特征值为$\lambda$，对应的特征向量为$\boldsymbol{\alpha}$。由$\mathbf{A}^2-3\mathbf{A}+2\mathbf{E}=0$得
+  设矩阵$\boldsymbol{A}$的特征值为$\lambda$，对应的特征向量为$\boldsymbol{\alpha}$。由$\boldsymbol{A}^2-3\boldsymbol{A}+2\boldsymbol{E}=0$得
   \[\begin{aligned}
-    \mathbf{A}^2\boldsymbol{\alpha}-3\mathbf{A}\boldsymbol{\alpha}+2\mathbf{E}\boldsymbol{\alpha}&=0\\
+    \boldsymbol{A}^2\boldsymbol{\alpha}-3\boldsymbol{A}\boldsymbol{\alpha}+2\mathbf{E}\boldsymbol{\alpha}&=0\\
     \lambda^2\boldsymbol{\alpha}-3\lambda\boldsymbol{\alpha}+2\boldsymbol{\alpha}&=0
   \end{aligned}\]
   因为特征向量$\boldsymbol{\alpha}$不为零，所以
   \[\begin{aligned}
   \lambda^2-3\lambda+2&=0\\
   (\lambda-1)(\lambda-2)&=0
-  \end{aligned}\]解得矩阵$\mathbf{A}$的特征值为$1$和$2$。由于矩阵$\mathbf{A}$的特征值均大于零
-  所以矩阵$\mathbf{A}$是正定矩阵。
+  \end{aligned}\]解得矩阵$\boldsymbol{A}$的特征值为$1$和$2$。由于矩阵$\boldsymbol{A}$的特征值均大于零
+  所以矩阵$\boldsymbol{A}$是正定矩阵。
 \end{solution}
-\begin{example}[\citeu{gaodai_3}]\label{eg:6}
+\begin{example}[\citeu{gaodai_3}]\label{eg:9}
   判断矩阵$A=\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ 是否为正定矩阵，并证明之。
 \end{example}
 \begin{proof}
   首先，$A$ 是实对称矩阵，满足正定矩阵的前提条件。
 计算特征多项式：
 \[
-|\lambda E - A| = \begin{vmatrix} \lambda - 2 & -1 \\ -1 & \lambda - 2 \end{vmatrix} 
-= (\lambda - 2)^2 - 1 = \lambda^2 - 4\lambda + 3 = (\lambda - 1)(\lambda - 3)
+|\lambda\mathbf{E}-\boldsymbol{A}| = \begin{vmatrix} \lambda - 2 & -1 \\ -1 & \lambda - 2 \end{vmatrix} 
+= (\lambda - 2)^2 - 1 = \lambda^2 - 4\lambda + 3 = (\lambda - 1)(\lambda - 3),
 \]
 解得特征值 $\lambda_1 = 1$，$\lambda_2 = 3$，均大于0。
-根据正定矩阵的特征值判定定理，$A$ 为正定矩阵
+根据正定矩阵的特征值判定定理，$\boldsymbol{A}$为正定矩阵.
 \end{proof}
 \begin{example}[\citeu{li_2}]\label{eg:5}
-  设$A$是$n$阶正定矩阵,$B$是$n$阶半正定矩阵,并且满足$A^2=B^2$.
-  证明:$B$是正定矩阵
+  设$\boldsymbol{A}$是$n$阶正定矩阵,$\boldsymbol{B}$是$n$阶半正定矩阵,并且满足$\boldsymbol{A}^2=\boldsymbol{B}^2$.
+  证明:$\boldsymbol{B}$是正定矩阵
 \end{example}
 综合以上例题可以看出，特征值法在适用场景上具有明显的指向性：该方法不依赖矩阵元素的具体形式，只需借助特征值的符号即可完成判定，因此在抽象矩阵、满足矩阵方程的矩阵判定中具有天然优势；
 对于阶数较低、结构对称且规整的具体矩阵，求解特征值过程简便，也适合使用特征值法。与其他方法相比，特征值法逻辑简洁、理论性强，能够将正定性问题转化为特征值符号问题，
@@ -145,11 +155,11 @@
 尽管特征值法应用广泛，但其适用边界同样清晰。当矩阵结构复杂、难以构造特征方程，或问题本身不涉及特征值信息时，该方法不仅难以实施，还会增加不必要的计算量。
 例如以下例题：
 \begin{example}
-  设$\mathbf{A}$为$n$阶实对称矩阵，且$\mathbf{A}=\mathbf{D}^\mathrm{T}\mathbf{D}$，其中$\mathbf{D}$为$r\times n$行满秩矩阵，
-  证明$\mathbf{A}$为正定矩阵。
+  设$\boldsymbol{A}$为$n$阶实对称矩阵，且$\boldsymbol{A}=\boldsymbol{D}^\mathrm{T}\boldsymbol{D}$，其中$\boldsymbol{D}$为$r\times n$行满秩矩阵，
+  证明$\boldsymbol{A}$为正定矩阵。
 \end{example}
 在该问题中，矩阵由乘积形式给出，核心判定依据是列满秩结构，与特征值无直接关联，使用特征值法无法建立有效推导路径，因此该方法在此类结构型判定问题中不适用。这一例子说明，特征值法更适合以特征值、矩阵方程为条件的定性问题，对于由矩阵分解、秩条件给出的结构型判定问题，应优先使用拆分法、合同法等更为直接的方法。
-\section{惯性指数法}
+\section{惯性指数法}%3_4
 二次型的正定性与其惯性指数存在内在联系，实二次型为正定二次型的充分必要条件是其正惯性指数等于矩阵的阶数，基于这一结论，
 通过非退化线性替换将二次型化为标准形并计算正惯性指数的判定方法，称为惯性指数法。下面结合例题来进一步理解惯性指数法。
 \begin{example}[\citeu{gaodai_1}]
@@ -172,7 +182,7 @@
     \right.,\quad \text{即}
   \begin{pmatrix}
     y_1\\y_2\\y_3
-  \end{pmatrix}=\mathbf{C}\begin{pmatrix}
+  \end{pmatrix}=\boldsymbol{C}\begin{pmatrix}
     x_1\\x_2\\x_3
   \end{pmatrix}=\begin{pmatrix}
     1&\frac{2}{5}&\frac{6}{5}\\
@@ -181,12 +191,12 @@
     x_1\\x_2\\x_3
   \end{pmatrix}
   \end{equation*}
-  显然$\mathbf{C}$是可逆的，所以$\boldsymbol{y}=\mathbf{C}\boldsymbol{x}$是非退化线性替换则$f(x_1,x_2,x_3)=10y_1^2+\frac{2}{5}y_2^2-\frac{7029}{5}y_3^2$。
+  显然$\boldsymbol{C}$是可逆的，所以$\boldsymbol{Y}=\boldsymbol{C}\boldsymbol{X}$是非退化线性替换则$f(x_1,x_2,x_3)=10y_1^2+\frac{2}{5}y_2^2-\frac{7029}{5}y_3^2$。
   因为$\frac{7029}{5}<0$,所以二次型的正惯性指数为$2$，因此二次型$f(x_1,x_2,x_3)$不是正定的。
   
   我们用顺序主子式法来验证一下我们的结果。
 
-  由$f(x_1,x_2,x_3)=10x_1^2 + 8x_1x_2 + 24x_1x_3 + 2x_2^2 - 28x_2x_3 + x_3^2$得二次型对应得矩阵为\[\mathbf{A}=
+  由$f(x_1,x_2,x_3)=10x_1^2 + 8x_1x_2 + 24x_1x_3 + 2x_2^2 - 28x_2x_3 + x_3^2$得二次型对应得矩阵为\[\boldsymbol{A}=
   \begin{pmatrix}
     10 & 4 & 12\\4 & 2 & -14\\12 & -14 & 1
   \end{pmatrix}\]
@@ -203,7 +213,7 @@
   &=20-672-672-288-1960-16=-3588<0
     \end{aligned} $
     
-    所以$\mathbf{A}$不是正定矩阵，既二次型$f(x_1,x_2,x_3)=10x_1^2 + 8x_1x_2 + 24x_1x_3 + 2x_2^2 - 28x_2x_3 + x_3^2$不是正定的。
+    所以$\boldsymbol{A}$不是正定矩阵，即二次型$f(x_1,x_2,x_3)=10x_1^2 + 8x_1x_2 + 24x_1x_3 + 2x_2^2 - 28x_2x_3 + x_3^2$不是正定的。
 \end{solution}
 
 \begin{example}[\citeu{gaodai_4}]
@@ -211,9 +221,9 @@ $f(x_1,x_2,\cdots,x_n) = (x_1+a_1x_2)^2 + (x_2+a_2x_3)^2 + \cdots + (x_{n-1}+a_{
 其中$a_i(i=1,2,\cdots,n)$为实数. 试问: 当$a_1,a_2,\cdots,a_n$满足何种条件时,二次型$f(x_1,x_2,\cdots,x_n)$为正定二次型?
 \end{example}
 \begin{solution}
-  令\[\boldsymbol{y}=\begin{pmatrix}
+  令\[\boldsymbol{Y}=\begin{pmatrix}
     y_1\\y_2\\y_3\\\vdots\\y_{n-1}\\y_n
-  \end{pmatrix}=\boldsymbol{Cx}=\boldsymbol{C}\begin{pmatrix}
+  \end{pmatrix}=\boldsymbol{CX}=\boldsymbol{C}\begin{pmatrix}
     x_1\\x_2\\x_3\\\vdots\\x_{n-1}\\x_n
   \end{pmatrix}=\begin{pmatrix}
     1     & a_1   & 0      & \cdots & 0      &0\\
@@ -229,7 +239,7 @@ $f(x_1,x_2,\cdots,x_n) = (x_1+a_1x_2)^2 + (x_2+a_2x_3)^2 + \cdots + (x_{n-1}+a_{
   将矩阵$C$按第一列展开得
   $$|C|\xlongequal{\text{按第一列展开}}1+(-1)^{n+1}a_1a_2\cdots a_n$$
 
-  所以当$a_1a_2\cdots a_n\neq(-1)^n$即$|C|\neq 0$ $C$是可逆的。因此$\boldsymbol{y}=\boldsymbol{Cx}$是非退化线性替换，
+  所以当$a_1a_2\cdots a_n\neq(-1)^n$即$|C|\neq 0$ $C$是可逆的。因此$\boldsymbol{Y}=\boldsymbol{CX}$是非退化线性替换，
   此时二次型$f(x_1,x_2,x_3)$的正惯性指数为$n$,所以二次型是正定的。
 \end{solution}
 从上述例题可以看出，惯性指数法适用于以二次型形式直接给出、易于通过配方法或正交变换化为标准形的判定问题，
@@ -242,16 +252,17 @@ $f(x_1,x_2,\cdots,x_n) = (x_1+a_1x_2)^2 + (x_2+a_2x_3)^2 + \cdots + (x_{n-1}+a_{
 该问题仅给出矩阵方程条件，无具体二次型表达式，无法构造线性替换与标准形，因此惯性指数法完全不适用。这一例子表明，惯性指数法仅适用于具体二次型或可显式表示的矩阵，
 对于抽象矩阵、仅含运算关系的矩阵，应优先选用特征值法、拆分法等更适宜的判定方法。
 
-\section{合同法}
+\section{合同法}  %3_6
 由正定矩阵的性质可得\begin{enumerate}
-  \item 与正定矩阵合同的矩阵也是正定矩阵
-  \item 任意$n$阶正定矩阵$\boldsymbol{A}$均与$n$阶单位矩阵$\mathbf{E}$合同，即存在可逆矩阵$\boldsymbol{C}$,使得$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$
+  \item 与正定矩阵合同的矩阵也是正定矩阵；
+  \item 任意$n$阶正定矩阵$\boldsymbol{A}$均与$n$阶单位矩阵$\mathbf{E}$合同，即存在可逆矩阵$\boldsymbol{C}$,使得$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$/。
 \end{enumerate}
 因此我们也可以通过合同关系来判定矩阵的正定性。对于元素已知的具体矩阵，可通过对矩阵做合同变换使其化为对角矩阵，若对角矩阵的对角元均为正数，则原矩阵正定。
-而对于元素未知的抽象矩阵，可通过矩阵能否拆分成可逆矩阵的转置乘积来判定矩阵的正定性，即$$A=C^\mathrm{T}C,\quad \text{其中C是可逆矩阵。}$$
+而对于元素未知的抽象矩阵，可通过矩阵能否拆分成可逆矩阵的转置乘积来判定矩阵的正定性，即
+$$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C},\quad \text{其中$\boldsymbol{C}$是可逆矩阵。}$$
 \begin{example}[\citeu{wai_3}(Wilson测试矩阵)]  
-证明矩阵$W$是正定矩阵\[
-W = \begin{bmatrix}
+证明矩阵$\boldsymbol{W}$是正定矩阵\[
+\boldsymbol{W} = \begin{bmatrix}
 5 & 7 & 6 & 5 \\
 7 & 10 & 8 & 7 \\
 6 & 8 & 10 & 9 \\
@@ -260,9 +271,9 @@ W = \begin{bmatrix}
 \]
 \end{example}
 \begin{solution}
-  对矩阵$W$做初等变化,构造增广矩阵
+  对矩阵$\boldsymbol{W}$做初等变化,构造增广矩阵
 \[\begin{aligned}
-\begin{bmatrix} W\\E\end{bmatrix}
+\begin{bmatrix} \boldsymbol{W}\\\mathbf{E}\end{bmatrix}
 &=
 \begin{bmatrix}
 5 & 7 & 6 & 5 \\
@@ -308,16 +319,18 @@ W = \begin{bmatrix}
 0 & 0 & 0 & 1
 \end{bmatrix}\\
 &=
-\begin{bmatrix} \Lambda \\ P \end{bmatrix}.
+\begin{bmatrix} \boldsymbol{\Lambda} \\ \boldsymbol{P} \end{bmatrix}.
 \end{aligned}\]
 所以$P^\mathrm{T}AP=\Lambda$。因为$\Lambda$的对角元均为正数，所以$W$是正定矩阵。
 \end{solution}
 \begin{example}
-  设$A$为正定矩阵，证明$A^{-1}$是正定矩阵
+  设$\boldsymbol{A}$为正定矩阵，证明$\boldsymbol{A}^{-1}$是正定矩阵
 \end{example}
 \begin{solution}
-  由于$A$正定，则存在可逆矩阵$C$,使得$A=C^\mathrm{T}C$，所以$A^{-1}=(C^\mathrm{T}C)^{-1}=C^{-1}(C^{-1})^\mathrm{T}$
-  令$G=C^\mathrm{T}$,则$A^{-1}=G^\mathrm{T}G$，因为$G$是可逆矩阵，所以$A^{-1}$是正定矩阵。
+  由于$\boldsymbol{A}$正定，则存在可逆矩阵$\boldsymbol{C}$,使得$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$，
+  所以$$A^{-1}=(C^\mathrm{T}C)^{-1}=C^{-1}(C^{-1})^\mathrm{T},$$
+  令$\boldsymbol{G}=\boldsymbol{C}^\mathrm{T}$,则$\boldsymbol{A}^{-1}=\boldsymbol{G}^\mathrm{T}\boldsymbol{G}$，
+  因为$\boldsymbol{G}$是可逆矩阵，所以$\boldsymbol{A}^{-1}$是正定矩阵。
 \end{solution}
 从上述例题可以看出，合同法主要适用于两类问题：一是元素已知的具体矩阵，可通过初等合同变换化为对角形并判断对角元符号；
 二是抽象矩阵，可将其表示为$\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$的形式从而判定合同关系。但合同法也存在明显局限，当矩阵阶数较高、元素复杂时，合同变换计算量较大且步骤繁琐；
@@ -327,90 +340,136 @@ W = \begin{bmatrix}
   设$f(x_1,x_2,x_3)=(x_1+x_2)^2+(x_2+x_3)^2+(x^3+x_1)^2$，判断该二次型是否正定。
 \end{example}
 此类问题以平方和形式出现，核心是判断线性替换是否可逆，使用惯性指数法更为直接，若强行采用合同法构造合同变换，过程冗余且无必要，因此合同法在此类二次型判定中不适用。
-\section{拆分法}\label{2_6}
-当$A$是正定矩阵时，我们知道$A$可以拆分成可逆矩阵的转置乘积，即\\$A=C^\mathrm{T}C，\text{其中C是可逆矩阵}$.
-然而经过对正定矩阵的研究表明$C$不是可逆矩阵也可以证明$A$是正定矩阵，
-只需要$C$是秩为$n$的列(行)满秩实矩阵，使得$A=C^\mathrm{T}C(CC^\mathrm{T})$，则$A$正定。
-这样一来，就极大的扩充矩阵拆分的范围，减轻了计算的负担。
+\section{拆分法}\label{3_6}
+由正定矩阵的分解定理可得，正定矩阵可表示为可逆矩阵与其转置的乘积，即存在可逆矩阵$\boldsymbol{C}$
+,使得$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$。进一步研究表明，该条件可以放宽：
+若存在列满秩矩阵$\boldsymbol{C}\in \mathbb{R}^{m\times n}(\operatorname{rank}(\boldsymbol{C})=n)$，使得$$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C},$$或
+存在行满秩矩阵$\boldsymbol{C}\in \mathbb{R}^{n\times m}(\operatorname{rank}(\boldsymbol{C})=n)$，使得$$\boldsymbol{A}=\boldsymbol{C}\boldsymbol{C}^\mathrm{T},$$则
+$\boldsymbol{A}$必为正定矩阵。基于这一结论将矩阵拆分为合适乘积形式的判定方法称为拆分法。下面结合具体例题说明该方法的应用过程与适用特点。
 \begin{example}[\citeu{gaodai_3}]
-  设 $A_1,A_2,\dots,A_k$ 均为 $n$ 阶实对称正定矩阵，$c_1,c_2,\dots,c_k>0$，则
+  设 $\boldsymbol{A_1},\boldsymbol{A_2},\dots,\boldsymbol{A_k}$均为$n$阶实对称正定矩阵，$c_1,c_2,\dots,c_k>0$，则
 \[
-M = c_1A_1 + c_2A_2 + \cdots + c_kA_k
+\boldsymbol{M}=c_1\boldsymbol{A_1}+c_2\boldsymbol{A_2}+\cdots +c_k\boldsymbol{A_k}
 \]
 为正定矩阵。
 \end{example}
 \begin{solution}
-    由正定矩阵的合同等价条件：实对称矩阵 $A$ 正定 $\iff A \simeq E_n$（与单位矩阵合同），即存在可逆矩阵 $P_i$，使得
+    由正定矩阵的合同等价条件：实对称矩阵$\boldsymbol{A}$正定$\iff \boldsymbol{A}\simeq \mathbf{E_n}$（与单位矩阵合同），
+    即存在可逆矩阵$\boldsymbol{C_i}$，使得
     \[
-    A_i = C_i^\mathrm{T} C_i,\quad i=1,2,\dots,k.
-    \]代入 $M$ 并整理：因 $c_i>0$，令 $d_i=\sqrt{c_i}$，则
+    \boldsymbol{A_i} =\boldsymbol{C_i}^\mathrm{T}\boldsymbol{C_i},\quad i=1,2,\dots,k.
+    \]代入$\boldsymbol{M}$并整理：因$c_i>0$令$d_i=\sqrt{c_i}$，则
     \[
-    M = \sum_{i=1}^k c_i C_i^\mathrm{T} P_i
-        = \sum_{i=1}^k (d_i C_i)^\mathrm{T} (d_i C_i).
+    \boldsymbol{M}=\sum_{i=1}^k c_i\boldsymbol{C_i}^\mathrm{T}\boldsymbol{P_i}
+        = \sum_{i=1}^k (d_i\boldsymbol{C_i})^\mathrm{T}(d_i\boldsymbol{C_i}).
     \]
-    记 $Q_i = d_i C_i$，则 $Q_i$ 仍可逆，于是
+    记 $\boldsymbol{Q_i}=d_i\boldsymbol{C_i}$，则$\boldsymbol{Q_i}$仍可逆，于是
     \[
-    M = \sum_{i=1}^k Q_i^\mathrm{T} Q_i.
+    \boldsymbol{M}=\sum_{i=1}^k\boldsymbol{Q_i}^\mathrm{T}\boldsymbol{Q_i}.
     \]
     
     令
     \[
-    Q = \begin{pmatrix} Q_1 \\ Q_2 \\ \vdots \\ Q_k \end{pmatrix},
+    \boldsymbol{Q}=\begin{pmatrix} \boldsymbol{Q_1}\\\boldsymbol{Q_2}\\ \vdots \\ \boldsymbol{Q_k}\end{pmatrix},
     \]
-    则 $Q$ 为 $kn\times n$ 列满秩矩阵，且
+    则$\boldsymbol{Q}$为$kn\times n$ 列满秩矩阵，且
     \[
-    Q^\mathrm{text}{T} Q = \begin{pmatrix} Q_1^\mathrm{T} & Q_2^\mathrm{T} & \cdots & Q_k^\mathrm{T} \end{pmatrix}
-                \begin{pmatrix} Q_1 \\ Q_2 \\ \vdots \\ Q_k \end{pmatrix}
-                = \sum_{i=1}^k Q_i^\mathrm{T} Q_i = M.
+    \boldsymbol{Q}^\mathrm{T}\boldsymbol{Q}=\begin{pmatrix}\boldsymbol{Q_1}^\mathrm{T} &\boldsymbol{Q_2}^\mathrm{T} & \cdots &\boldsymbol{Q_k^}\mathrm{T} \end{pmatrix}
+                \begin{pmatrix} \boldsymbol{Q_1} \\ \boldsymbol{Q_2} \\ \vdots \\ \boldsymbol{Q_k} \end{pmatrix}
+                = \sum_{i=1}^k \boldsymbol{Q_i}^\mathrm{T} \boldsymbol{Q_i}= \boldsymbol{M}.
     \]
-    由定理~\ref{theo_6}得矩阵$M$正定，
+    由定理~\ref{theo_6}得矩阵$\boldsymbol{M}$正定，
 \end{solution}
 \begin{example}[\citeu{wai_1}]
-  设 $A$ 为 $n$ 阶实对称正定矩阵，$D$ 为任意 $r \times n$ 实矩阵，则矩阵\[M = A + D^\mathrm{T} D\]是正定矩阵。
+  设$\boldsymbol{A}$为$n$阶实对称正定矩阵，$\boldsymbol{D}$为任意$r \times n$实矩阵，
+  则矩阵\[\boldsymbol{M} =\boldsymbol{A} + \boldsymbol{D}^\mathrm{T}\boldsymbol{D}\]是正定矩阵。
 \end{example}
 \begin{solution}
-  由于 $A$ 是 $n$ 阶实对称正定矩阵，因此存在$n$阶可逆矩阵 $C_1$，满足$A = C_1^\mathrm{T} C_1$,
-  所以\[M=C_1^\mathrm{T} C_1 + D^\mathrm{T} D=
-  \begin{pmatrix} C_1^\mathrm{T} & D^\mathrm{T} \end{pmatrix} \begin{pmatrix} C_1 \\ D \end{pmatrix}\]
+  由于$\boldsymbol{A}$是$n$阶实对称正定矩阵，因此存在$n$阶可逆矩阵$\boldsymbol{C_1}$，满足$\boldsymbol{A}=\boldsymbol{C_1}^\mathrm{T}\boldsymbol{C_1}$,
+  所以\[\boldsymbol{M}=\boldsymbol{C_1}^\mathrm{T}\boldsymbol{C_1}+\boldsymbol{D}^\mathrm{T}\boldsymbol{D}=
+  \begin{pmatrix}\boldsymbol{C_1}^\mathrm{T} &\boldsymbol{D}^\mathrm{T} \end{pmatrix} \begin{pmatrix}\boldsymbol{C_1}\\\boldsymbol{D}\end{pmatrix}\]
   
-  令\[C = \begin{pmatrix} C_1 \\ D \end{pmatrix},\text{其中 $C$ 为 $(n+r) \times n$ 阶实矩阵。}\]
+  令\[\boldsymbol{C}=\begin{pmatrix}\boldsymbol{C_1}\\\boldsymbol{D}\end{pmatrix},\text{其中 $\boldsymbol{C}$ 为 $(n+r) \times n$阶实矩阵。}\]
   
-  则\[M=C^\mathrm{T}C\]
+  则\[\boldsymbol{M}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}\]
   
-  下面证明 $C$ 列满秩：任取向量 $X \in \mathbb{R}^n$,则当$CX=0$时，有
+  下面证明$\boldsymbol{C}$ 列满秩：任取向量$\boldsymbol{X} \in \mathbb{R}^n$,则当$\boldsymbol{CX}=0$时，有
           \[
-          CX=\begin{pmatrix} C_1 \\ D \end{pmatrix}X = 0 \implies C_1 X= 0.
+          \boldsymbol{CX}=\begin{pmatrix}\boldsymbol{C_1}\\\boldsymbol{D} \end{pmatrix}\boldsymbol{X} = 0 \implies \boldsymbol{C_1X}= 0.
           \]
-          由 $C_1$ 可逆得 $X=0$，即齐次方程组 $CX=0$ 仅有零解，故
+          由$\boldsymbol{C_1}$可逆得$\boldsymbol{X}=0$，即齐次方程组$\boldsymbol{CX}=0$仅有零解，故
           \[
-          \operatorname{rank}(C)=n.
+          \operatorname{rank}(\boldsymbol{C})=n.
           \]
 
-    综上，$M = C^\mathrm{T} C$ 且 $C$是秩为$n$的列满秩矩阵，因此 $M$ 为正定矩阵。
+    综上，$\boldsymbol{M} =\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$且$\boldsymbol{C}$是秩为$n$的列满秩矩阵，因此$\boldsymbol{M}$为正定矩阵。
 \end{solution}
+上述例题可以看出，拆分法适用于可表示为若干正定矩阵线性组合、可表示为平方和形式，或可构造列满秩乘积结构的矩阵判定问题。
+该方法放宽了对可逆性的要求，仅需列满秩即可判定，适用范围更广、计算更灵活。但拆分法的适用范围同样有限，当矩阵为给定数值的低阶具体矩阵，
+或仅需快速判定正定性而无需进行结构分解时，拆分法计算步骤偏多、效率偏低。如例题：
+\begin{example}
+  判断矩阵\[\begin{pmatrix}5&2&-4\\2&1&-2\\-4&-2&5\end{pmatrix}\]是否为正定矩阵。
+\end{example}
+该矩阵为具体数值矩阵，直接计算顺序主子式即可快速得出结论，而使用拆分法需要寻找合适的乘积分解，过程繁琐，
+因此拆分法在此类数值矩阵直接判定问题中不具备优势。
 \section{总结}
-以上~\ref{2_1}到~\ref{2_6}就是高等代数中比较常用的判定方法，然而事实上正定矩阵的证明通常采用多种方法，少有题目只采用一种方法就可以判定出来，
-往往需要综合多种方法来判定。
+本章前述各节（~\ref{3_1}至~\ref{3_6}）系统梳理了高等代数中判定实对称矩阵正定性的典型方法，这些方法均基于正定矩阵的不同等价刻画构建，
+共同构成了一个多元互补的理论体系。其适用范围与操作效能各有侧重，在具体问题的分析与求解中需依据矩阵的结构特征与已知条件进行合理遴选。
+
+具体而言，定义法逻辑基础坚实，直接依托正定矩阵的核心概念进行验证，适用于矩阵可表示为已知正定矩阵之和、积、逆等简单组合的情形，
+但其有效性高度依赖于二次型的可化简性，对于含参矩阵或结构复杂的抽象矩阵难以直接应用。顺序主子式法操作流程规范、计算步骤直观，
+在低阶具体矩阵及单参数范围的判定中优势显著，然而随着矩阵阶数升高，高阶行列式的计算复杂度呈指数增长，且无法处理无具体元素的抽象矩阵问题。
+特征值法理论性强，不依赖矩阵元素的显式表达，在抽象矩阵、满足矩阵方程条件的判定中具有天然优势，是处理定性证明问题的首选工具，
+但其在矩阵结构复杂或与特征值无关的问题中难以建立有效推导路径。惯性指数法将正定性判定转化为标准形中正项个数的统计，对于以二次型形式直接给出、
+易于配方或正交变换的问题尤为适用，但不适用于仅给出矩阵运算关系的抽象判定问题。合同法通过合同变换或转置乘积分解判定正定性，
+适用于具体矩阵的对角化判定及抽象矩阵的结构分解，但在高阶复杂矩阵或平方和形式的二次型判定中操作冗余、效率偏低。
+拆分法通过构造列满秩矩阵的乘积结构进行判定，放宽了对可逆性的要求，适用范围较广、计算灵活，尤其适用于正定矩阵线性组合与平方和结构问题，
+但在具体数值矩阵的直接判定中步骤偏多、不具备优势。
+
+在实际应用中，正定矩阵的判定往往并非单一方法所能完成，而需综合运用多种方法进行交叉验证与协同推导。如下例所示：
 
 \begin{example}
-  设$A,B$均为$n$阶实对称正定矩阵，且$AB=BA$，证明$AB$是正定矩阵
+  设$\boldsymbol{A},\boldsymbol{B}$均为$n$阶实对称正定矩阵，且$\boldsymbol{AB}=\boldsymbol{BA}$，证明$\boldsymbol{AB}$是正定矩阵
 \end{example}
 \begin{solution}
 
-  先证$AB$是对称矩阵，因为$$(AB)^\mathrm{T}=B^\mathrm{T}A^\mathrm{T}=BA=AB$$所以$AB$是对称矩阵。
+  先证$\boldsymbol{AB}$是对称矩阵，因为
+  $$(\boldsymbol{AB})^\mathrm{T}=\boldsymbol{B}^\mathrm{T}\boldsymbol{A}^\mathrm{T}=\boldsymbol{BA}=\boldsymbol{AB},$$
+  所以$\boldsymbol{AB}$是对称矩阵。
 
-  由$A,B$均为$n$阶实对称正定矩阵，则存在可逆矩阵$Q,P$使得$A=Q^\mathrm{T}Q,B=P^\mathrm{T}P$,所以$AB=Q^\mathrm{T}(QP^\mathrm{T}P)$.
+  由$\boldsymbol{A},\boldsymbol{B}$均为$n$阶实对称正定矩阵，则存在可逆矩阵$\boldsymbol{Q},\boldsymbol{P}$使得
+  $$\boldsymbol{A}=\boldsymbol{Q}^\mathrm{T}\boldsymbol{Q},\boldsymbol{B}=\boldsymbol{P}^\mathrm{T}\boldsymbol{P},$$
+  所以$$\boldsymbol{AB}=\boldsymbol{Q}^\mathrm{T}(\boldsymbol{Q}\boldsymbol{P}^\mathrm{T}P).$$
 
-  由矩阵的性质我们可以得到$Q^\mathrm{T}(QP^\mathrm{T}P)$与$(QP^\mathrm{T}P)Q^\mathrm{T}=(PQ^\mathrm{T})^\mathrm{T}PQ^\mathrm{T}$
+  由矩阵的性质我们可以得到
+  $\boldsymbol{Q}^\mathrm{T}(\boldsymbol{QP}^\mathrm{T}\boldsymbol{P})$与
+  $(\boldsymbol{QP}^\mathrm{T}\boldsymbol{P})\boldsymbol{Q}^\mathrm{T}=(\boldsymbol{PQ}^\mathrm{T})^\mathrm{T}\boldsymbol{PQ}^\mathrm{T}$
   具有相同的特征值。
   
-  任取向量 $X \in \mathbb{R}^n$有
-  $$X(PQ^\mathrm{T})^\mathrm{T}PQ^\mathrm{T}X=(PQ^\mathrm{T}X)^\mathrm{T}PQ^\mathrm{T}X\geqslant0$$
-  而$PQ^\mathrm{T}X\neq0$,所以$X(PQ^\mathrm{T})^\mathrm{T}PQ^\mathrm{T}X>0$
+  任取向量$\boldsymbol{X}\in \mathbb{R}^n$有
+  $$\boldsymbol{X}(\boldsymbol{PQ}^\mathrm{T})^\mathrm{T}\boldsymbol{PQ}^\mathrm{T}\boldsymbol{X}
+  =(\boldsymbol{PQ}^\mathrm{T}\boldsymbol{X})^\mathrm{T}\boldsymbol{PQ}^\mathrm{T}\boldsymbol{X}\geqslant0,$$而
+  $\boldsymbol{PQ}^\mathrm{T}\boldsymbol{X}\neq0$,所以
+  $\boldsymbol{X}(\boldsymbol{PQ}^\mathrm{T})^\mathrm{T}\boldsymbol{PQ}^\mathrm{T}\boldsymbol{X}>0。$
 
-  由定义法得$(PQ^\mathrm{T})^\mathrm{T}PQ^\mathrm{T}$正定，则$(PQ^\mathrm{T})^\mathrm{T}PQ^\mathrm{T}$的特征值全大于零,
-  从而$AB=Q^\mathrm{T}(QP^\mathrm{T}P)$的特征值也全大于零，所以$AB$为正定矩阵
+  由定义法得$(\boldsymbol{PQ}^\mathrm{T})^\mathrm{T}\boldsymbol{PQ}^\mathrm{T}$正定，
+  则$(\boldsymbol{PQ}^\mathrm{T})^\mathrm{T}\boldsymbol{PQ}^\mathrm{T}$的特征值全大于零,
+  从而$\boldsymbol{AB}=\boldsymbol{Q}^\mathrm{T}(\boldsymbol{QP}^\mathrm{T}\boldsymbol{P})$的特征值也全大于零，
+  所以$\boldsymbol{AB}$为正定矩阵。
 \end{solution}
-在本道例题当中，我们运用到了正定矩阵的合同法将矩阵拆分成可逆矩阵的转置乘积，接着运用定义法证明转置乘积是正定的，最后运用特征值法证明
-目标矩阵是正定的。综合运用了三种判定方法，是一道综合性的题目，由此我们也可以看出，在实际解题运用当中，我们应当灵活的采取判定方法，
-多方面理解题目。
+在本例题的求解过程中，我们采用了多种正定矩阵判定方法协同完成证明：首先运用合同法将原矩阵拆分成可逆矩阵与其转置的乘积形式；
+其次依托定义法证明该转置乘积矩阵的正定性，最后运用特征值法完成目标矩阵的正定性判定。
+该例题综合运用了三种判定方法，体现了正定矩阵判定问题的多路径、多视角特征。由此可见，在实际问题求解中，应根据矩阵的结构特征与已知条件灵活遴选判定方法。
+
+综观本章内容，对正定矩阵判定方法的系统梳理与深入剖析，不仅为相关习题的求解提供了多元化的技术路径与策略指导，
+亦对高等代数课程的教学实施具有重要的参考价值。从解题实践的角度看，本章所归纳的多种判定方法，基于正定矩阵的不同等价刻画构建了互补的理论框架，
+能够针对不同结构特征与已知条件的矩阵问题，提供适配性的判定方案，有效提升了问题求解的灵活性与严谨性。
+在教学层面，通过对比分析各判定方法的理论依据、适用条件及效能边界，有助于引导学生深刻理解正定矩阵各等价命题之间的内在逻辑关联，
+突破单一方法的局限，构建完整的知识体系。同时，通过多方法交叉验证与综合应用的训练，可培养学生根据问题特征灵活选择与协同运用判定工具的能力，
+进而提升其对矩阵理论体系的整体把握水平与代数思维素养，为后续线性代数相关内容的学习奠定坚实的方法论基础。
+
+
+
+
+
+
