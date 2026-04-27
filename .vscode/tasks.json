@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LaTeX 转 Word(适配你的目录)",
+      "type": "shell",
+      "command": "pandoc",
+      "args": [
+        "-s", "${file}",
+        "-o", "${fileDirname}/${fileBasenameNoExtension}.docx",
+        "--from=latex",
+        "--to=docx",
+        "--citeproc",
+        "--bibliography=${workspaceFolder}/文献/refs.bib"
+      ],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

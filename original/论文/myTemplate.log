@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  22 APR 2026 04:52
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  27 APR 2026 13:24
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1795,13 +1795,13 @@ Overfull \hbox (50.45892pt too wide) detected at line 193
 
 
 ] [10] [11] [12] [13] [14]
-Overfull \hbox (44.46709pt too wide) detected at line 323
+Overfull \hbox (44.46709pt too wide) detected at line 331
 [][]
  []
 
-[15] [16] [17] [18]
+[15] [16] [17] [18] [19]
 Missing character: There is no 。 (U+3002) in font [lmroman12-regular]:mapping=tex-text;!
-[19]) [20]
+) [20]
 \openout2 = `zhengwen/chaptfour.aux'.
 
  (./zhengwen/chaptfour.tex
@@ -1867,10 +1867,10 @@ Package rerunfilecheck Info: File `myTemplate.out' has not changed.
 (rerunfilecheck)             Checksum: 1A54C20D9D715FCF4F890B239276A641;2887.
  ) 
 Here is how much of TeX's memory you used:
- 36812 strings out of 468167
- 783467 string characters out of 5436503
- 1364713 words of memory out of 5000000
- 64623 multiletter control sequences out of 15000+600000
+ 36859 strings out of 468167
+ 786460 string characters out of 5436503
+ 1364714 words of memory out of 5000000
+ 64670 multiletter control sequences out of 15000+600000
  663077 words of font info for 270 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  118i,20n,131p,1271b,917s stack positions out of 10000i,1000n,20000p,200000b,200000s
