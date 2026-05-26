@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  27 APR 2026 13:24
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  26 MAY 2026 18:44
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1769,22 +1769,16 @@ Package fontspec Info:
 
  (./zhengwen/chapttwo.tex
 第2章
+LaTeX Font Info:    Font shape `U/lasy/b/n' in size <8> not available
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 23.
+LaTeX Font Info:    Font shape `U/lasy/b/n' in size <6> not available
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 23.
 [4
 
 
 
 
-]
-LaTeX Font Info:    Font shape `U/lasy/b/n' in size <8> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 67.
-LaTeX Font Info:    Font shape `U/lasy/b/n' in size <6> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 67.
- [5] [6]
-Overfull \hbox (50.45892pt too wide) detected at line 193
-\OML/cmm/b/it/12.045 C[]C[]AC[]C[] \OT1/cmr/m/n/12.045 = [] [] [] = [] \OML/cmm/m/it/12.045 ;
- []
-
-[7]) [8]
+] [5] [6] [7]) [8]
 \openout2 = `zhengwen/chaptthree.aux'.
 
  (./zhengwen/chaptthree.tex
@@ -1794,14 +1788,7 @@ Overfull \hbox (50.45892pt too wide) detected at line 193
 
 
 
-] [10] [11] [12] [13] [14]
-Overfull \hbox (44.46709pt too wide) detected at line 331
-[][]
- []
-
-[15] [16] [17] [18] [19]
-Missing character: There is no 。 (U+3002) in font [lmroman12-regular]:mapping=tex-text;!
-) [20]
+] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19]) [20]
 \openout2 = `zhengwen/chaptfour.aux'.
 
  (./zhengwen/chaptfour.tex
@@ -1811,12 +1798,7 @@ Missing character: There is no 。 (U+3002) in font [lmroman12-regular]:mapping=
 
 
 
-] [22]
-Overfull \hbox (31.4492pt too wide) in paragraph at lines 76--80
-\TU/SimSun(0)/m/n/12.045 其 中 $\OML/cmm/b/it/12.045 A[]$ \TU/SimSun(0)/m/n/12.045 是 $\OML/cmm/b/it/12.045 A$ \TU/SimSun(0)/m/n/12.045 的 左 上 角 $\OML/cmm/m/it/12.045 n \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 1$ \TU/SimSun(0)/m/n/12.045 阶 子 矩 阵 \TU/TimesNewRoman(0)/m/n/12.045 (\TU/SimSun(0)/m/n/12.045 即 $\OML/cmm/m/it/12.045 n \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 1$ \TU/SimSun(0)/m/n/12.045 阶 顺 序 主 子 阵\TU/TimesNewRoman(0)/m/n/12.045 )\TU/SimSun(0)/m/n/12.045 ，| $\OML/cmm/b/it/12.045 ^^K \OT1/cmr/m/n/12.045 = (\OML/cmm/m/it/12.045 a[]; a[]; []  ; a[]\OT1/cmr/m/n/12.045 )[]$
- []
-
-[23] [24]) [25]
+] [22] [23] [24]) [25]
 \openout2 = `zhengwen/chaptfive.aux'.
 
  (./zhengwen/chaptfive.tex
@@ -1867,10 +1849,10 @@ Package rerunfilecheck Info: File `myTemplate.out' has not changed.
 (rerunfilecheck)             Checksum: 1A54C20D9D715FCF4F890B239276A641;2887.
  ) 
 Here is how much of TeX's memory you used:
- 36859 strings out of 468167
- 786460 string characters out of 5436503
- 1364714 words of memory out of 5000000
- 64670 multiletter control sequences out of 15000+600000
+ 36837 strings out of 468167
+ 785042 string characters out of 5436503
+ 1362714 words of memory out of 5000000
+ 64648 multiletter control sequences out of 15000+600000
  663077 words of font info for 270 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  118i,20n,131p,1271b,917s stack positions out of 10000i,1000n,20000p,200000b,200000s

@@ -31,9 +31,9 @@
 根据Cholesky分解定理，存在唯一的对角元为正数的上三角矩阵$\boldsymbol{R}$，使得
 $\boldsymbol{A}=\boldsymbol{R}^\mathrm{T}\boldsymbol{R}$
 令对角矩阵
-$$\boldsymbol{D}=\operatorname{diag}(r_{11}^2, r_{22}^2, \cdots, r_{nn}^2), \quad r_{ii}>0,$$
+$$\boldsymbol{D}=\operatorname{diag}\{r_{11}^2, r_{22}^2, \cdots, r_{nn}^2\}, \quad r_{ii}>0,$$
 构造矩阵
-$$\boldsymbol{S}=\boldsymbol{R} \cdot \operatorname{diag}\left(\frac{1}{r_{11}}, \frac{1}{r_{22}}, \cdots, \frac{1}{r_{nn}}\right),$$
+$$\boldsymbol{S}=\boldsymbol{R} \cdot \operatorname{diag}\{\frac{1}{r_{11}}, \frac{1}{r_{22}}, \cdots, \frac{1}{r_{nn}}\},$$
 则$\boldsymbol{S}$为对角元全为$1$的上三角矩阵，且$\boldsymbol{R}=\boldsymbol{S}\sqrt{\boldsymbol{D}}$。代入Cholesky分解式得：
 $$\boldsymbol{A}=\boldsymbol{R}^\mathrm{T}\boldsymbol{R}=(\boldsymbol{S}\sqrt{\boldsymbol{D}})^\mathrm{T}(\boldsymbol{S}\sqrt{\boldsymbol{D}})
 =\boldsymbol{S}^\mathrm{T}\boldsymbol{D}\boldsymbol{S}.$$
@@ -50,13 +50,13 @@ $$\boldsymbol{A}=\boldsymbol{R}^\mathrm{T}\boldsymbol{R}=(\boldsymbol{S}\sqrt{\b
 
 充分性：
 若存在分解$\boldsymbol{A}=\boldsymbol{S}^\mathrm{T}\boldsymbol{D}\boldsymbol{S}$，其中$\boldsymbol{S}$为对角元全为$1$的可逆上三角矩阵，
-$\boldsymbol{D}=\operatorname{diag}(d_1,d_2,\cdots,d_n),d_i>0$。
+$\boldsymbol{D}=\operatorname{diag}\{d_1,d_2,\cdots,d_n\},d_i>0$。
 对任意非零向量$\boldsymbol{X}\in\mathbb{R}^n$，令$\boldsymbol{Y}=\boldsymbol{SX}$，则$\boldsymbol{Y}\neq 0$，且
 $$\boldsymbol{X}^\mathrm{T}\boldsymbol{A}\boldsymbol{X}=\boldsymbol{X}^\mathrm{T}\boldsymbol{S}^\mathrm{T}\boldsymbol{D}\boldsymbol{SX}
 =\boldsymbol{Y}^\mathrm{T}\boldsymbol{DY}=\sum_{i=1}^n d_i y_i^2 > 0.$$
 故$\boldsymbol{A}$为正定矩阵，其所有顺序主子式均大于零。
 
-综上，命题得证
+综上，命题得证。
 \end{proof}
 在该例中，必要性方向的论证借助了Cholesky分解定理，以此构造出满足要求的矩阵$\boldsymbol{S}$和$\boldsymbol{D}$，从而为这一部分证明奠定了比较牢固的基础。
 充分性方向则转而使用正定二次型的定义来完成推导，这恰好反映出正定矩阵的各种等价刻画之间能够形成一个自洽的逻辑闭环。
@@ -70,38 +70,39 @@ $$\boldsymbol{X}^\mathrm{T}\boldsymbol{A}\boldsymbol{X}=\boldsymbol{X}^\mathrm{T
         \item $|\boldsymbol{A}|\leqslant a_{11}a_{22}\cdots a_{nn}$
     \end{enumerate}
 \end{example}
-\begin{solution}
+\begin{proof}
     (1)将矩阵$\boldsymbol{A}$进行分块如下：
 \[\boldsymbol{A}=\begin{pmatrix}\boldsymbol{A_{n-1}} & \boldsymbol{\alpha} \\\boldsymbol{\alpha}^\mathrm{T} & a_{nn} \end{pmatrix}
 \]
-其中$\boldsymbol{A_{n-1}}$是$\boldsymbol{A}$的左上角$n-1$阶子矩阵(即$n-1$阶顺序主子阵)，
+其中$\boldsymbol{A_{n-1}}$是$\boldsymbol{A}$的$n-1$阶顺序主子阵，
 $\boldsymbol{\alpha}=(a_{1n}, a_{2n}, \cdots, a_{n-1,n})^\mathrm{T}$是列向量。因为$\boldsymbol{A}$是正定矩阵，所以其顺序主子阵\boldsymbol{$A_{n-1}}$也是正定的，
 故$\boldsymbol{A_{n-1}}$ 可逆，且$H_{n-1}=|\boldsymbol{A_{n-1}}|>0$。
 
 构造分块初等矩阵$\boldsymbol{P}$,对$\boldsymbol{A}$作初等变换：
 \[
-\boldsymbol{P}=\begin{pmatrix}\mathbf{E_{n-1}} & 0 \\ -\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1} & 1 \end{pmatrix},\quad
+\boldsymbol{P}=\begin{pmatrix}\mathbf{E_{n-1}} & \boldsymbol{0} \\ -\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1} & 1 \end{pmatrix},\quad
 \text{其中$\mathbf{E_{n-1}}$为$n-1$阶单位矩阵.}\]
 
-计算$\boldsymbol{P}^\mathrm{T}\boldsymbol{A}\boldsymbol{P}$：
+则
 \begin{align*}
-\boldsymbol{P}^\mathrm{T}\boldsymbol{A}\boldsymbol{P}&= \begin{pmatrix}\mathbf{E_{n-1}} & -\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha} \\ 0 & 1 \end{pmatrix} 
+\boldsymbol{P}^\mathrm{T}\boldsymbol{A}\boldsymbol{P}&= \begin{pmatrix}\mathbf{E_{n-1}} & -\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha} \\ \boldsymbol{0} & 1 \end{pmatrix} 
 \begin{pmatrix}\boldsymbol{A_{n-1}} & \boldsymbol{\alpha} \\ \boldsymbol{\alpha}^\mathrm{T} & a_{nn} \end{pmatrix} 
-\begin{pmatrix} \mathbf{E_{n-1}} & 0 \\ -\boldsymbol{\alpha}^\mathrm{T} \boldsymbol{A_{n-1}}^{-1} & 1 \end{pmatrix} \\
-&= \begin{pmatrix} \boldsymbol{A_{n-1}} & 0 \\ 0 & a_{nn} - \boldsymbol{\alpha}^\mathrm{T} \boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha} \end{pmatrix}
-\end{align*}
-该变换保持行列式的值不变，对两边取行列式：
-\[
+\begin{pmatrix} \mathbf{E_{n-1}} & \boldsymbol{0} \\ -\boldsymbol{\alpha}^\mathrm{T} \boldsymbol{A_{n-1}}^{-1} & 1 \end{pmatrix} \\
+&= \begin{pmatrix} \boldsymbol{A_{n-1}} & \boldsymbol{0} \\ \boldsymbol{0} & a_{nn} - \boldsymbol{\alpha}^\mathrm{T} \boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha} \end{pmatrix}
+,\end{align*}
+该变换保持行列式的值不变，对两边取行列式得
+\begin{equation}\label{eq_2}
 |\boldsymbol{P}^\mathrm{T}\boldsymbol{A}\boldsymbol{P}|=|\boldsymbol{A}|=
-|\boldsymbol{A_{n-1}}|\cdot(a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha})
-\]
-由于$\boldsymbol{A}$正定，对于任意非零向量$\boldsymbol{X}$，$\boldsymbol{X}^\mathrm{T}\boldsymbol{A}\boldsymbol{X}>0$。
-取$\boldsymbol{X}=\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha}$，
-可知$\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha}>0$，因此：
+|\boldsymbol{A_{n-1}}|\cdot(a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha})  .  
+\end{equation}
+由于$\boldsymbol{A}$是正定矩阵，所以$\boldsymbol{A_{n-1}}$也是正定矩阵。
+因此对于任意非零向量$\boldsymbol{X}$，有$\boldsymbol{X}^\mathrm{T}\boldsymbol{A_{n-1}}\boldsymbol{X}>0$。
+取$\boldsymbol{X}=\boldsymbol{\alpha}$，
+得$\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha}>0$，因此
 \[
 a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha }\le a_{nn},
 \]
-代入行列式公式得：
+代入~\ref{eq_2}得
 \[
 |\boldsymbol{A}|=H_{n-1}\cdot(a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha})\le H_{n-1} \cdot a_{nn},
 \]
@@ -113,20 +114,20 @@ a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}}^{-1}\boldsymbol{\alpha
 
 假设对于任意$n-1$阶正定矩阵，结论成立，即$n-1$阶正定矩阵的行列式小于等于其对角元乘积。
 
-对于$n$阶正定矩阵$\boldsymbol{A}$，由(1)的结论可知：
+对于$n$阶正定矩阵$\boldsymbol{A}$，由(1)的结论可知
 \[
-|\boldsymbol{A}\le a_{nn} \cdot |\boldsymbol{A_{n-1}}|
+|\boldsymbol{A}|\le a_{nn} \cdot |\boldsymbol{A_{n-1}}|
 \]
 其中$\boldsymbol{A_{n-1}}$是$n-1$阶正定矩阵。根据归纳假设：
 \[
-|\boldsymbol{A_{n-1}}|\le a_{11}a_{22}\cdots a_{n-1,n-1}
+|\boldsymbol{A_{n-1}}|\le a_{11}a_{22}\cdots a_{n-1,n-1},
 \]
-因此：
+因此
 \[
-|\boldsymbol{A}|\le a_{nn} \cdot (a_{11}a_{22}\cdots a_{n-1,n-1}) = a_{11}a_{22}\cdots a_{nn}
+|\boldsymbol{A}|\le a_{nn} \cdot (a_{11}a_{22}\cdots a_{n-1,n-1}) = a_{11}a_{22}\cdots a_{nn},
 \]
-由数学归纳法原理，不等式对任意正整数 $n$ 成立。
-\end{solution}
+由数学归纳法得不等式对任意正整数 $n$ 成立。
+\end{proof}
 这个例子充分地诠释了正定矩阵在不等式理论中如何发挥其工具价值。首先正定矩阵的任意顺序主子阵依然保持正定性，这种性质方面的继承关系，
 实际上为分块处理以及构造递推式的证明创造了条件。在论证中进一步用到了由正定矩阵所诱导的二次型的正定性，
 即$\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{A_{n-1}^{-1}}\boldsymbol{\alpha}>0$,这一不等式成立的前提是
@@ -152,13 +153,14 @@ f(x,y,z)=x^2 + 2y^2 + z^2 + xy + xz - 3x - 2y - z
 f_x = 2x + y + z - 3 = 0\\
 f_y = x + 4y - 2 = 0\\
 f_z = x + 2z - 1 = 0
-\end{cases},\text{解此方程组，得驻点为}
+\end{cases},\text{解方程组得}
 \begin{cases}
     x=\frac{8}{5}\\ y=\frac{1}{10}\\z=-\frac{3}{10}
-\end{cases}
+\end{cases},\text{所以驻点为}(\frac{8}{5},\frac{1}{10},-\frac{3}{10})
 \]
 
-求二阶偏导数，得Hessian矩阵：
+
+求二阶偏导数，得Hessian矩阵为
 \[
 \boldsymbol{H}=
 \begin{pmatrix}

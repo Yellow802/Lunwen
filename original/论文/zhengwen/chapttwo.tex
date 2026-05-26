@@ -20,8 +20,8 @@
     矩阵$A$为正定的。
 \end{definition}
 \begin{definition}[\citeu{wai_1}]
-    设$A \in \mathbb{R}^{n \times n}$,若$A=A^\mathrm{T}$,对任意的$0\neq \boldsymbol{X} \in \mathbb{R}^n $,均有$\boldsymbol{X}^\mathrm{T}\boldsymbol{AX}>0$,
-    则称$\boldsymbol{A}$为对称正定矩阵。
+    设$\boldsymbol{A} \in \mathbb{R}^{n \times n}$,若$\boldsymbol{A}=\boldsymbol{A}^\mathrm{T}$,对任意的$\boldsymbol{0}\neq \boldsymbol{X} \in \mathbb{R}^n $,
+    均有$\boldsymbol{X}^\mathrm{T}\boldsymbol{AX}>0$,则称$\boldsymbol{A}$为对称正定矩阵。
 \end{definition}
 \begin{definition}[\citeu{gaodai_1}]
     子式
@@ -65,15 +65,28 @@
 
     $(2)\Rightarrow(3)$:取$\boldsymbol{P}$为正交矩阵$\boldsymbol{Q}$，
     则$\boldsymbol{Q}^\mathrm{T}\boldsymbol{AQ}=\boldsymbol{\Lambda}=\operatorname{diag}\left\{\lambda_1,\lambda_2,\cdots,\lambda_n\right\}$,
-    其中$\lambda_i$是$\boldsymbol{A}$的特征值，所以$\left\{{\lambda_1,\lambda_2,\cdots,\lambda_n}\right\}=\boldsymbol{Q}^\mathrm{T}\boldsymbol{AQ}>0$,
-    即$\boldsymbol{A}$的$n$个特征值全大于零。
+    其中$\lambda_i$是$\boldsymbol{A}$的特征值，所以$\operatorname{diag}\left\{{\lambda_1,\lambda_2,\cdots,\lambda_n}\right\}=\boldsymbol{Q}^\mathrm{T}\boldsymbol{AQ}>0$,
+    所以$\boldsymbol{A}$的$n$个特征值全大于零。
 
     $(3)\Rightarrow(4)$：因为$\boldsymbol{A}$是实对称矩阵，由引理~\ref{le_1}存在正交矩阵$\boldsymbol{Q}$，
     使得$\boldsymbol{Q}^\mathrm{T}\boldsymbol{AQ}=\boldsymbol{\Lambda}=\operatorname{diag}\left\{ \lambda_1,\lambda_2,\cdots,\lambda_n\right\}$,
     其中$\lambda_i$是$\boldsymbol{A}$的特征值，因为$\boldsymbol{A}$的特征值全大于零，
-    所以取$\boldsymbol{P}$为$\boldsymbol{Q}\operatorname{diag}\left\{ \sqrt{\lambda_1},\sqrt{\lambda_2},\cdots,\sqrt{\lambda_n} \right\}$,
-    则$$\boldsymbol{P}^\mathrm{T}\boldsymbol{AP}=\operatorname{diag}\left\{ \sqrt{\lambda_1},\sqrt{\lambda_2},\cdots,\sqrt{\lambda_n} \right\}^\mathrm{T},$$
-    $\operatorname{diag}\left\{ \sqrt{\lambda_1},\sqrt{\lambda_2},\cdots,\sqrt{\lambda_n} \right\}=\mathbf{E}$,所以存在可逆矩阵$\boldsymbol{P}$，
+    所以取$$\boldsymbol{P}=\boldsymbol{Q}\operatorname{diag}\left\{\frac{1}{\sqrt{\lambda_1}},\frac{1}{\sqrt{\lambda_2}},\cdots,\frac{1}{\sqrt{\lambda_n}} \right\},$$
+    则\[\begin{aligned}
+        \boldsymbol{P}^\mathrm{T}\boldsymbol{AP} & =\operatorname{diag}\left\{\frac{1}{\sqrt{\lambda_1}},\frac{1}{\sqrt{\lambda_2}},\cdots,\frac{1}{\sqrt{\lambda_n}}
+        \right\}\boldsymbol{Q}^\mathrm{T}\boldsymbol{AQ}\operatorname{diag}\left\{\frac{1}{\sqrt{\lambda_1}},\frac{1}{\sqrt{\lambda_2}},\cdots,\frac{1}{\sqrt{\lambda_n}}
+        \right\}\\
+        & =\begin{pmatrix}\frac{1}{\sqrt{\lambda_1}}& & &\\ & \frac{1}{\sqrt{\lambda_2}} & &\\ & & \ddots & \\ & & & \frac{1}{\sqrt{\lambda_n}}\end{pmatrix}
+        \begin{pmatrix}\lambda_1 & & &\\ & \lambda_2 & &\\ & & \ddots & \\ & & & \lambda_n\end{pmatrix}
+        \begin{pmatrix}\frac{1}{\sqrt{\lambda_1}}& & &\\ & \frac{1}{\sqrt{\lambda_2}} & &\\ & & \ddots & \\ & & & \frac{1}{\sqrt{\lambda_n}}\end{pmatrix}\\
+        & =\begin{pmatrix}
+            \frac{1}{\sqrt{\lambda_1}} \lambda_1 \frac{1}{\sqrt{\lambda_1}}& & &\\
+             & \frac{1}{\sqrt{\lambda_2}} \lambda_2 \frac{1}{\sqrt{\lambda_2}} & &\\
+             & & \ddots & \\
+             & & & \frac{1}{\sqrt{\lambda_n}} \lambda_n \frac{1}{\sqrt{\lambda_n}}
+            \end{pmatrix}=\mathbf{E},
+\end{aligned}\]
+   所以存在可逆矩阵$\boldsymbol{P}$，
     使得$\boldsymbol{P}^\mathrm{T}\boldsymbol{AP}=\mathbf{E}$。
 
     $(4)\Rightarrow(5)$:因为存在可逆矩阵$\boldsymbol{P}$，使得$\boldsymbol{P}^\mathrm{T}\boldsymbol{AP}=\mathbf{E}$,
@@ -107,7 +120,7 @@
     设$\boldsymbol{A}$是一个正定矩阵.由定理~\ref{main:1}的~\ref{prop:1_5}得，存在一个可逆矩阵$\boldsymbol{Q}$,使得$\boldsymbol{A}=\boldsymbol{Q}^\mathrm{T}\boldsymbol{Q}$,
     两边取行列式得$|\boldsymbol{A}|=|\boldsymbol{Q}^\mathrm{T}||\boldsymbol{Q}|=|\boldsymbol{Q}|^2>0$。
 \end{proof}
-\begin{theorem}%可以引用外文或者高代书
+\begin{theorem}\label{theo_4}%可以引用外文或者高代书
     实二次型
     $$f(x_1,x_2,\cdots,x_n)=\sum_{i=1}^{n} \sum_{j=1}^{n} a_{ij}x_ix_j=\boldsymbol{X}^\mathrm{T}\boldsymbol{AX}$$
     是正定矩阵的充分必要条件为矩阵$\boldsymbol{A}$的顺序主子式全大于零。
@@ -120,10 +133,10 @@
     \begin{vmatrix}
         a_{11} & a_{12} & \cdots & a_{1k}\\
         a_{21} & a_{22} & \cdots & a_{2k}\\
-        \vdots & \vdots &          \vdots\\
+        \vdots & \vdots &        &  \vdots\\
         a_{k1} & a_{k2} & \cdots & a_{kk}
-    \end{vmatrix},\quad k=1,2,\cdots,n,
-    \]大于零，因此二次型$f$的各阶顺序主子式全大于零。
+    \end{vmatrix}>0,\quad k=1,2,\cdots,n,
+    \]因此二次型$f$的各阶顺序主子式全大于零。
 
     充分性：对$n$作数学归纳法,
 
@@ -134,7 +147,7 @@
     \begin{pmatrix}
         a_{11} & a_{12} & \cdots & a_{1,n-1}\\
         a_{21} & a_{22} & \cdots & a_{2,n-1}\\
-        \vdots & \vdots &          \vdots\\
+        \vdots & \vdots &        &  \vdots\\
         a_{n-1,1} & a_{n-1,2} & \cdots & a_{n-1,n-1}
     \end{pmatrix},\quad \boldsymbol{\alpha}=
     \begin{pmatrix}
@@ -156,14 +169,14 @@
     由定理~\ref{main:1}的~\ref{prop:1_4}，存在$n-1$阶可逆矩阵$\boldsymbol{P}$,使得$\boldsymbol{P}^\mathrm{T}\boldsymbol{AP}=\mathbf{E}_{n-1}$。
     令\[\boldsymbol{C_1}=\begin{pmatrix}\boldsymbol{P} & 0\\0 & 1\end{pmatrix},\]
 于是\[\boldsymbol{C_1}^\mathrm{T}\boldsymbol{A}\boldsymbol{C_1}=
-\begin{pmatrix}\boldsymbol{P}^\mathrm{T} & 0\\0 & 1\end{pmatrix}
+\begin{pmatrix}\boldsymbol{P}^\mathrm{T} & \boldsymbol{0}\\\boldsymbol{0} & 1\end{pmatrix}
 \begin{pmatrix}
     \boldsymbol{A_1} & \boldsymbol{\alpha}\\
     \boldsymbol{\alpha}^\mathrm{T} & a_{nn}
 \end{pmatrix}
 \begin{pmatrix}
-    \boldsymbol{P} & 0\\
-    0 & 1
+    \boldsymbol{P} & \boldsymbol{0}\\
+    \boldsymbol{0} & 1
 \end{pmatrix}=
 \begin{pmatrix}
     \boldsymbol{E_{n-1}} & \boldsymbol{G}^\mathrm{T}\boldsymbol{\alpha}\\
@@ -172,11 +185,12 @@
 再令\[\boldsymbol{C_2}=
 \begin{pmatrix}
     \boldsymbol{E_{n-1}} & -\boldsymbol{G}^\mathrm{T}\boldsymbol{\alpha}\\
-    0 & 1
+    \boldsymbol{0} & 1
 \end{pmatrix},\]
-则\[\boldsymbol{C_2}^\mathrm{T}\boldsymbol{C_1}^\mathrm{T}\boldsymbol{A}\boldsymbol{C_1}\boldsymbol{C_2}=
+则\[\begin{aligned}
+\boldsymbol{C_2}^\mathrm{T}\boldsymbol{C_1}^\mathrm{T}\boldsymbol{A}\boldsymbol{C_1}\boldsymbol{C_2} & =
 \begin{pmatrix}
-    \boldsymbol{E_{n-1}} & 0\\
+    \boldsymbol{E_{n-1}} & \boldsymbol{0}\\
     -\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{G} & 1
 \end{pmatrix}
 \begin{pmatrix}
@@ -185,12 +199,13 @@
 \end{pmatrix}
 \begin{pmatrix}
     \boldsymbol{E_{n-1}} & -\boldsymbol{G}^\mathrm{T}\boldsymbol{\alpha}\\
-    0 & 1
-\end{pmatrix}=
+    \boldsymbol{0} & 1
+\end{pmatrix}\\ & =
 \begin{pmatrix}
-    \boldsymbol{E_{n-1}} & 0\\
-    0 & a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{GG}^\mathrm{T}\boldsymbol{\alpha}
-\end{pmatrix},\]
+    \boldsymbol{E_{n-1}} & \boldsymbol{0}\\
+    \boldsymbol{0} & a_{nn}-\boldsymbol{\alpha}^\mathrm{T}\boldsymbol{GG}^\mathrm{T}\boldsymbol{\alpha}
+\end{pmatrix},
+\end{aligned}\]
 令\[
 \boldsymbol{C} = \boldsymbol{C_1}\boldsymbol{C_2},\quad a_{nn} - \boldsymbol{\alpha}^\mathrm{T}\boldsymbol{G}\boldsymbol{G}^\mathrm{T} \boldsymbol{\alpha} = a,
 \]
@@ -208,7 +223,7 @@
 \[
 |\boldsymbol{C}|^2 |\boldsymbol{A}| = a,
 \]
-由条件有$|\boldsymbol{A}|>0$, 因此$a>0$。显然
+由条件得$|\boldsymbol{A}|>0$, 因此$a>0$。又因为
 \[
 \begin{pmatrix}
 1 & & & \\
@@ -241,7 +256,7 @@
 
 综上所述， 实二次型
     $$f(x_1,x_2,\cdots,x_n)=\sum_{i=1}^{n} \sum_{j=1}^{n} a_{ij}x_ix_j=\boldsymbol{X}^\mathrm{T}\boldsymbol{AX},$$
-    是正定矩阵的充分必要条件为矩阵$A$的顺序主子式全大于零。
+    是正定矩阵的充分必要条件为矩阵$\boldsymbol{A}$的顺序主子式全大于零。
 \end{proof}
 \begin{theorem}
     实二次型$f(x_1,x_2,\cdots,x_n)$是正定的充分必要条件是它的正惯性指数等于$n$。
@@ -252,7 +267,7 @@
         d_1{y_1}^2+d_2{y_2}^2+\cdots d_n{y_n}^2\label{eq_1}
     \end{equation}
     由引理~\ref{le_2}得二次型$f(x_1,x_2,\cdots,x_n)$是正定的当且仅当~\ref{eq_1}是正定，
-    而~\ref{eq_1}是正定的当且仅当$d_i>0(i=1,2,\cdots,n)$，即二次型$f(x_1,x_2,\cdots,x_n)$的正惯性指数等于$n$。
+    而~\ref{eq_1}是正定的当且仅当$d_i>0(i=1,2,\cdots,n)$，所以二次型$f(x_1,x_2,\cdots,x_n)$的正惯性指数等于$n$。
 \end{proof}
 \begin{theorem}\label{theo_6}
     设$\boldsymbol{A}$是$n$阶实对称矩阵，则$\boldsymbol{A}$正定的充分必要条件是存在秩为$n$的列满秩实矩阵$\boldsymbol{C}$，
@@ -260,10 +275,11 @@
 \end{theorem}
 \begin{proof}
     必要性：因为$\boldsymbol{A}$是正定矩阵，由定理~\ref{main:1}的~\ref{prop:1_5}，存在可逆矩阵$\boldsymbol{C}$使得$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$，
-    因为$\boldsymbol{C}$是可逆的，所以$\boldsymbol{C}$是列满秩的，所以必要性成立。
+    因为$\boldsymbol{C}$是可逆的，所以$\boldsymbol{C}$是列满秩的，因此必要性成立。
 
     充分性：设$\boldsymbol{A}=\boldsymbol{C}^\mathrm{T}\boldsymbol{C}$,任取一组不为零的向量$\boldsymbol{X}\in \mathbb{R}^n$，有
     $$\boldsymbol{X}^\mathrm{T}\boldsymbol{AX}=\boldsymbol{X}^\mathrm{T}\boldsymbol{C}^\mathrm{T}\boldsymbol{CX}
     =(\boldsymbol{CX})^\mathrm{T}(\boldsymbol{CX})=\left\|\boldsymbol{CX}\right\|^2\geqslant 0.$$
-    因为$\boldsymbol{C}$是列满秩的，所以$\boldsymbol{X}\neq 0\Rightarrow \boldsymbol{CX}\neq 0 \Rightarrow\left\|\boldsymbol{CX}\right\|^2>0$,从而$\boldsymbol{A}$是正定矩阵。
+    因为$\boldsymbol{C}$是列满秩的，所以$\boldsymbol{X}\neq \boldsymbol{0}\Rightarrow \boldsymbol{CX}\neq \boldsymbol{0} 
+    \Rightarrow\left\|\boldsymbol{CX}\right\|^2>0$,从而$\boldsymbol{A}$是正定矩阵。
 \end{proof}
