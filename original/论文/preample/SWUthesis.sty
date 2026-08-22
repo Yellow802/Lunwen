@@ -157,14 +157,14 @@
 
 % style: page layout
 % 一级标题靠左对齐，小4号字体并加粗
-\CTEXsetup[format+={\zihao{4}}]{chapter}
+\CTEXsetup[format+={\zihao{1}}]{chapter}
 \CTEXsetup[number={\arabic{chapter}}]{chapter}%将章序号设置成阿拉伯数字
 %一级标题的序号后加句点
 %\CTEXsetup[name={,}]{section}
 \CTEXsetup[name={第,章}]{chapter}
 % 二级、三级标题缩进，小4号字体
-\CTEXsetup[format+={\flushleft\zihao{-4}}]{section}
-\CTEXsetup[format+={\zihao{-4}}]{subsection}
+\CTEXsetup[format+={\flushleft\zihao{-2}}]{section}
+\CTEXsetup[format+={\zihao{-2}}]{subsection}
 \CTEXoptions[today=small]
 \CTEXsetup[name={附录~}]{appendix}
 
@@ -234,7 +234,8 @@
 \newtheorem{lemma}{引理}             
 \newtheorem{exercise}{练习}          
 \def\theproblem{\thesection.\arabic{exercise}}     
-\newtheorem{definition}{{\bf 定义}}                
+\theoremstyle{definition}
+\newtheorem{definition}{定义}                
 \def\proofname{\bf 证明}                           
 %\def\CTEX@appendixname{}
 %\renewcommand{\appendices}{\heiti 附录}
@@ -246,7 +247,10 @@
 \newtheorem{corollary}[theorem]{推论}
 \theoremstyle{definition}
 \newtheorem*{solution}{解}%
-\newtheorem*{note}{注}      
+\newtheorem*{note}{注} 
+\newtheorem{question}{问}     
+\newcommand{\da}{\noindent\textbf{答：}}
+
 %\theoremstyle{definition}\newtheorem*{fenxi}{\heiti 分析\hspace{0.1mm}}   %
 \renewcommand\theenumi{{\rm(\arabic{enumi})}}
 \renewcommand\theenumii{{\rm\alph{enumii}}}

@@ -1,10 +1,10 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  29 MAR 2026 21:57
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.10)  22 AUG 2026 17:29
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**d:/Desktop/Lunwen/original/论文/myTemplate
-(d:/Desktop/Lunwen/original/论文/myTemplate.tex
+**e:/新建文件夹/Lunwen/original/论文/myTemplate
+(e:/新建文件夹/Lunwen/original/论文/myTemplate.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 (c:/texlive/2026/texmf-dist/tex/latex/ctex/ctexbook.cls (c:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg
@@ -1369,7 +1369,7 @@ Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
 )
 
 Class ctexbook Warning: Command `\CTEXsetup' is deprecated.
-(ctexbook)              \ctexset { chapter = { format+={\zihao {4}} } } is
+(ctexbook)              \ctexset { chapter = { format+={\zihao {1}} } } is
 (ctexbook)              set.
 
 
@@ -1384,7 +1384,7 @@ Class ctexbook Warning: Command `\CTEXsetup' is deprecated.
 
 Class ctexbook Warning: Command `\CTEXsetup' is deprecated.
 (ctexbook)              \ctexset { section = { format+={\flushleft \zihao
-(ctexbook)              {-4}} } } is set.
+(ctexbook)              {-2}} } } is set.
 
 
 Class ctexbook Warning: Command `\CTEXsetup' is deprecated.
@@ -1412,6 +1412,7 @@ Class ctexbook Warning: Command `\CTEXoptions' is deprecated.
 \c@proposition=\count481
 \c@property=\count482
 \c@example=\count483
+\c@question=\count484
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang2.sty
@@ -1426,29 +1427,29 @@ File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 
 
 Writing index file myTemplate.idx
-(./myTemplate.aux (./preample/coverpage.aux) (./declaration/declare.aux) (./fujian/abstract.aux) (./zhengwen/chaptone.aux) (./zhengwen/chapttwo.aux) (./zhengwen/chaptthree.aux) (./zhengwen/chaptfour.aux) (./zhengwen/chaptfive.aux) (./wenxian/bibfile.aux) (./fujian/zhixie.aux))
+(./myTemplate.aux (./preample/coverpage.aux) (./zhengwen/shufen.aux) (./zhengwen/gaodai.aux))
 \openout1 = `myTemplate.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1456,57 +1457,57 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup13
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 62.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 62.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 62.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 62.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 62.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 62.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 62.
-LaTeX Font Info:    Redeclaring math accent \check on input line 62.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 62.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 62.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 62.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 62.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 62.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 64.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 64.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 64.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 64.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 64.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 64.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 64.
+LaTeX Font Info:    Redeclaring math accent \check on input line 64.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 64.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 64.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 64.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 64.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 62.
+(Font)              `operators' in the math version `normal' on input line 64.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 62.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 64.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 62.
+(Font)              `operators' in the math version `bold' on input line 64.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 62.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 64.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 62.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 62.
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 62.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 62.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 62.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 64.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 62.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 62.
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 62.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 64.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 62.
-\c@lstlisting=\count484
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 64.
+\c@lstlisting=\count485
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
@@ -1549,285 +1550,54 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 62.
+Package hyperref Info: Link coloring ON on input line 64.
 (./myTemplate.out) (./myTemplate.out)
 \@outlinefile=\write6
 \openout6 = `myTemplate.out'.
 
-\openout2 = `preample/coverpage.aux'.
+\openout2 = `zhengwen/shufen.aux'.
 
- (./preample/coverpage.tex
-LaTeX Font Info:    Trying to load font information for U+msa on input line 8.
- (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+ (./zhengwen/shufen.tex
+第1章
+LaTeX Font Info:    Trying to load font information for U+msa on input line 11.
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 8.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 11.
  (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 8.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 11.
  (c:/texlive/2026/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-File: preample/xidalogo.png Graphic file (type bmp)
-<preample/xidalogo.png>
-
-Package fontspec Info: 
-(fontspec)             Script 'CJK' not explicitly supported within font
-(fontspec)             'YouYuan'. Check the typeset output, and if it is okay
-(fontspec)             then ignore this warning. Otherwise a different font
-(fontspec)             should be chosen.
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "YouYuan/BI" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "YouYuan/B" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "YouYuan/I" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'YouYuan(0)' created for font 'YouYuan'
-(fontspec)             with options [Script={CJK}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"YouYuan/OT:script=hani;language=dflt;"
-
-File: preample/xishi.png Graphic file (type bmp)
-<preample/xishi.png>
-
-
-LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <22.08249> not available
-(Font)              size <20.74> substituted on input line 29.
-
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <16.06> not available
-(Font)              size <17.28> substituted on input line 29.
+(Font)              size <17.28> substituted on input line 11.
 
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "SimSun/BI" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "SimSun/B" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "SimSun/I" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'SimSun(1)' created for font 'SimSun' with
-(fontspec)             options [Script={CJK}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"SimSun/OT:script=hani;language=dflt;"
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "KaiTi/BI" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "KaiTi/B" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "KaiTi/I" (it probably doesn't
-(fontspec)             exist).
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'KaiTi(0)' created for font 'KaiTi' with
-(fontspec)             options [Script={CJK}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"KaiTi/OT:script=hani;language=dflt;"
-
-) [1
-
-
-
-]
-\openout2 = `declaration/declare.aux'.
-
- (./declaration/declare.tex
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <10.53937> not available
-(Font)              size <10.95> substituted on input line 19.
-
-
-LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <7.52812> not available
-(Font)              size <8> substituted on input line 19.
+(Font)              size <10.95> substituted on input line 11.
 
 ) [1
 
 
 
-] (./myTemplate.toc)
-\tf@toc=\write7
-\openout7 = `myTemplate.toc'.
-
- [2
 
 
 ]
-\openout2 = `fujian/abstract.aux'.
+\openout2 = `zhengwen/gaodai.aux'.
 
- (./fujian/abstract.tex
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "FangSong/BI" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "FangSong/B" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "FangSong/I" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'FangSong(0)' created for font 'FangSong'
-(fontspec)             with options [Script={CJK}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"FangSong/OT:script=hani;language=dflt;"
-
-) [1
-
-]
-\openout2 = `zhengwen/chaptone.aux'.
-
- (./zhengwen/chaptone.tex
-第1章
-) [2
-
-
-
-
-]
-\openout2 = `zhengwen/chapttwo.aux'.
-
- (./zhengwen/chapttwo.tex
+ (./zhengwen/gaodai.tex
 第2章
-[3
-
-
-
-
-] [4] [5]
-Overfull \hbox (29.26456pt too wide) detected at line 180
-[][][][]\OML/cmm/m/it/12.045 A[][] \OT1/cmr/m/n/12.045 = [] [] [] = []
- []
-
-
-Overfull \hbox (32.47621pt too wide) in paragraph at lines 227--228
-[]\TU/SimSun(0)/m/n/12.045 这 就 是 说\TU/lmr/m/n/12.045 , \TU/SimSun(0)/m/n/12.045 矩 阵 $\OML/cmm/m/it/12.045 A$ \TU/SimSun(0)/m/n/12.045 与 单 位 矩 阵 合 同\TU/lmr/m/n/12.045 , \TU/SimSun(0)/m/n/12.045 因 此\TU/lmr/m/n/12.045 ,$\OML/cmm/m/it/12.045 A$ \TU/SimSun(0)/m/n/12.045 是 正 定 矩 阵\TU/lmr/m/n/12.045 , \TU/SimSun(0)/m/n/12.045 或 者 说\TU/lmr/m/n/12.045 , \TU/SimSun(0)/m/n/12.045 二 次 型 $\OML/cmm/m/it/12.045 f\OT1/cmr/m/n/12.045 (\OML/cmm/m/it/12.045 x[]; x[]; []  ; x[]\OT1/cmr/m/n/12.045 )$
- []
-
-[6]) [7]
-\openout2 = `zhengwen/chaptthree.aux'.
-
- (./zhengwen/chaptthree.tex
-第3章
-[8
-
-
-
-
-] [9] [10] [11]
-Missing character: There is no ， (U+FF0C) in font [lmroman12-regular]:mapping=tex-text;!
-
-Overfull \hbox (42.15004pt too wide) detected at line 251
-[][]
- []
-
-[12]
-Missing character: There is no ， (U+FF0C) in font [lmroman12-regular]:mapping=tex-text;!
-[13] [14]) [15]
-\openout2 = `zhengwen/chaptfour.aux'.
-
- (./zhengwen/chaptfour.tex
-第4章
-[16
-
-
-
-
-]
-Overfull \hbox (32.18372pt too wide) in paragraph at lines 70--74
-\TU/SimSun(0)/m/n/12.045 其 中 $\OML/cmm/m/it/12.045 A[]$ \TU/SimSun(0)/m/n/12.045 是 $\OML/cmm/m/it/12.045 A$ \TU/SimSun(0)/m/n/12.045 的 左 上 角 $\OML/cmm/m/it/12.045 n \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 1$ \TU/SimSun(0)/m/n/12.045 阶 子 矩 阵  |（即 $\OML/cmm/m/it/12.045 n \OMS/cmsy/m/n/12.045 ^^@ \OT1/cmr/m/n/12.045 1$ \TU/SimSun(0)/m/n/12.045 阶 顺 序 主 子 阵） ，| $\OML/cmm/m/it/12.045 ^^K \OT1/cmr/m/n/12.045 = (\OML/cmm/m/it/12.045 a[]; a[]; []  ; a[]\OT1/cmr/m/n/12.045 )[]$
- []
-
-[17] [18]) [19]
-\openout2 = `zhengwen/chaptfive.aux'.
-
- (./zhengwen/chaptfive.tex
-第5章
-) [20
-
-
-
-
-]
-\openout2 = `wenxian/bibfile.aux'.
-
- (./wenxian/bibfile.tex
-LaTeX Font Info:    Font shape `TU/SimSun(0)/m/sl' in size <10.53937> not available
-(Font)              Font shape `TU/SimSun(0)/m/it' tried instead on input line 22.
-) [21
-
-
-
-
-]
-\openout2 = `fujian/zhixie.aux'.
-
- (./fujian/zhixie.tex
-
-Class ctexbook Warning: Command `\CTEXsetup' is deprecated.
-(ctexbook)              \ctexset { chapter = { format+={\flushleft \zihao
-(ctexbook)              {4}\ziju {0}} } } is set.
-
-) [22
+) [2
 
 
 
 
 ] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
-(./myTemplate.aux (./preample/coverpage.aux) (./declaration/declare.aux) (./fujian/abstract.aux) (./zhengwen/chaptone.aux) (./zhengwen/chapttwo.aux) (./zhengwen/chaptthree.aux) (./zhengwen/chaptfour.aux) (./zhengwen/chaptfive.aux) (./wenxian/bibfile.aux) (./fujian/zhixie.aux))
+(./myTemplate.aux (./preample/coverpage.aux) (./zhengwen/shufen.aux) (./zhengwen/gaodai.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/08/05>
@@ -1835,21 +1605,18 @@ L3 programming layer <2022/08/05>
 
 
 LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 1.34248pt have occurred.
-
-
-LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+(Font)              up to 1.22pt have occurred.
 
 Package rerunfilecheck Info: File `myTemplate.out' has not changed.
-(rerunfilecheck)             Checksum: FA5AA9B56A58BD8AC41D8DFA9359C1C5;2546.
+(rerunfilecheck)             Checksum: 1CC01BF3ADD77219D6A0BEC2CA7D089A;574.
  ) 
 Here is how much of TeX's memory you used:
- 36712 strings out of 468167
- 779298 string characters out of 5436503
- 1366514 words of memory out of 5000000
- 64549 multiletter control sequences out of 15000+600000
- 662803 words of font info for 248 fonts, out of 8000000 for 9000
+ 35536 strings out of 468167
+ 728225 string characters out of 5436503
+ 1334574 words of memory out of 5000000
+ 63531 multiletter control sequences out of 15000+600000
+ 640646 words of font info for 114 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 118i,17n,131p,1271b,925s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 118i,10n,131p,1269b,677s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on myTemplate.pdf (25 pages).
+Output written on myTemplate.pdf (2 pages).
